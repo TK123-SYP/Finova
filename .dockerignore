@@ -1,0 +1,10 @@
+.git
+.gitignore
+.venv
+__pycache__
+*.py[cod]
+.pytest_cache
+.streamlit/auth_users.json
+database/finova.db
+database/finova_test.db
+tests

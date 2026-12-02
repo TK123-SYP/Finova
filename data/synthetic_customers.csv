@@ -1,0 +1,501 @@
+customer_id,full_name,email,phone,category,status,created_at,updated_at
+SYN-CUST-000001,Fictional Customer 0001,synthetic.customer.0001@example.invalid,+1-202-555-0100,Retail,Active,2025-11-02T00:00:00+00:00,2025-11-02T00:00:00+00:00
+SYN-CUST-000002,Fictional Customer 0002,synthetic.customer.0002@example.invalid,+1-202-555-0101,Premium,At Risk,2025-11-03T00:00:00+00:00,2025-11-03T00:00:00+00:00
+SYN-CUST-000003,Fictional Customer 0003,synthetic.customer.0003@example.invalid,+1-202-555-0102,Retail,Active,2025-11-04T00:00:00+00:00,2025-11-04T00:00:00+00:00
+SYN-CUST-000004,Fictional Customer 0004,synthetic.customer.0004@example.invalid,+1-202-555-0103,Retail,Active,2025-11-05T00:00:00+00:00,2025-11-05T00:00:00+00:00
+SYN-CUST-000005,Fictional Customer 0005,synthetic.customer.0005@example.invalid,+1-202-555-0104,Premium,Active,2025-11-06T00:00:00+00:00,2025-11-06T00:00:00+00:00
+SYN-CUST-000006,Fictional Customer 0006,synthetic.customer.0006@example.invalid,+1-202-555-0105,Retail,Active,2025-11-07T00:00:00+00:00,2025-11-07T00:00:00+00:00
+SYN-CUST-000007,Fictional Customer 0007,synthetic.customer.0007@example.invalid,+1-202-555-0106,Premium,Active,2025-11-08T00:00:00+00:00,2025-11-08T00:00:00+00:00
+SYN-CUST-000008,Fictional Customer 0008,synthetic.customer.0008@example.invalid,+1-202-555-0107,Retail,Active,2025-11-09T00:00:00+00:00,2025-11-09T00:00:00+00:00
+SYN-CUST-000009,Fictional Customer 0009,synthetic.customer.0009@example.invalid,+1-202-555-0108,Premium,Inactive,2025-11-10T00:00:00+00:00,2025-11-10T00:00:00+00:00
+SYN-CUST-000010,Fictional Customer 0010,synthetic.customer.0010@example.invalid,+1-202-555-0109,Retail,Active,2025-11-11T00:00:00+00:00,2025-11-11T00:00:00+00:00
+SYN-CUST-000011,Fictional Customer 0011,synthetic.customer.0011@example.invalid,+1-202-555-0110,Premium,Active,2025-11-12T00:00:00+00:00,2025-11-12T00:00:00+00:00
+SYN-CUST-000012,Fictional Customer 0012,synthetic.customer.0012@example.invalid,+1-202-555-0111,Business,Active,2025-11-13T00:00:00+00:00,2025-11-13T00:00:00+00:00
+SYN-CUST-000013,Fictional Customer 0013,synthetic.customer.0013@example.invalid,+1-202-555-0112,Retail,Active,2025-11-14T00:00:00+00:00,2025-11-14T00:00:00+00:00
+SYN-CUST-000014,Fictional Customer 0014,synthetic.customer.0014@example.invalid,+1-202-555-0113,Business,Active,2025-11-15T00:00:00+00:00,2025-11-15T00:00:00+00:00
+SYN-CUST-000015,Fictional Customer 0015,synthetic.customer.0015@example.invalid,+1-202-555-0114,Retail,Active,2025-11-16T00:00:00+00:00,2025-11-16T00:00:00+00:00
+SYN-CUST-000016,Fictional Customer 0016,synthetic.customer.0016@example.invalid,+1-202-555-0115,Retail,Active,2025-11-17T00:00:00+00:00,2025-11-17T00:00:00+00:00
+SYN-CUST-000017,Fictional Customer 0017,synthetic.customer.0017@example.invalid,+1-202-555-0116,Retail,At Risk,2025-11-18T00:00:00+00:00,2025-11-18T00:00:00+00:00
+SYN-CUST-000018,Fictional Customer 0018,synthetic.customer.0018@example.invalid,+1-202-555-0117,Retail,Active,2025-11-19T00:00:00+00:00,2025-11-19T00:00:00+00:00
+SYN-CUST-000019,Fictional Customer 0019,synthetic.customer.0019@example.invalid,+1-202-555-0118,Retail,At Risk,2025-11-20T00:00:00+00:00,2025-11-20T00:00:00+00:00
+SYN-CUST-000020,Fictional Customer 0020,synthetic.customer.0020@example.invalid,+1-202-555-0119,Retail,Inactive,2025-11-21T00:00:00+00:00,2025-11-21T00:00:00+00:00
+SYN-CUST-000021,Fictional Customer 0021,synthetic.customer.0021@example.invalid,+1-202-555-0120,Premium,Active,2025-11-22T00:00:00+00:00,2025-11-22T00:00:00+00:00
+SYN-CUST-000022,Fictional Customer 0022,synthetic.customer.0022@example.invalid,+1-202-555-0121,Business,Active,2025-11-23T00:00:00+00:00,2025-11-23T00:00:00+00:00
+SYN-CUST-000023,Fictional Customer 0023,synthetic.customer.0023@example.invalid,+1-202-555-0122,Retail,Active,2025-11-24T00:00:00+00:00,2025-11-24T00:00:00+00:00
+SYN-CUST-000024,Fictional Customer 0024,synthetic.customer.0024@example.invalid,+1-202-555-0123,Retail,Active,2025-11-25T00:00:00+00:00,2025-11-25T00:00:00+00:00
+SYN-CUST-000025,Fictional Customer 0025,synthetic.customer.0025@example.invalid,+1-202-555-0124,Business,Active,2025-11-26T00:00:00+00:00,2025-11-26T00:00:00+00:00
+SYN-CUST-000026,Fictional Customer 0026,synthetic.customer.0026@example.invalid,+1-202-555-0125,Premium,Active,2025-11-27T00:00:00+00:00,2025-11-27T00:00:00+00:00
+SYN-CUST-000027,Fictional Customer 0027,synthetic.customer.0027@example.invalid,+1-202-555-0126,Retail,Active,2025-11-28T00:00:00+00:00,2025-11-28T00:00:00+00:00
+SYN-CUST-000028,Fictional Customer 0028,synthetic.customer.0028@example.invalid,+1-202-555-0127,Premium,At Risk,2025-11-29T00:00:00+00:00,2025-11-29T00:00:00+00:00
+SYN-CUST-000029,Fictional Customer 0029,synthetic.customer.0029@example.invalid,+1-202-555-0128,Premium,Active,2025-11-01T00:00:00+00:00,2025-11-01T00:00:00+00:00
+SYN-CUST-000030,Fictional Customer 0030,synthetic.customer.0030@example.invalid,+1-202-555-0129,Retail,Active,2025-11-02T00:00:00+00:00,2025-11-02T00:00:00+00:00
+SYN-CUST-000031,Fictional Customer 0031,synthetic.customer.0031@example.invalid,+1-202-555-0130,Retail,Active,2025-11-03T00:00:00+00:00,2025-11-03T00:00:00+00:00
+SYN-CUST-000032,Fictional Customer 0032,synthetic.customer.0032@example.invalid,+1-202-555-0131,Retail,Active,2025-11-04T00:00:00+00:00,2025-11-04T00:00:00+00:00
+SYN-CUST-000033,Fictional Customer 0033,synthetic.customer.0033@example.invalid,+1-202-555-0132,Retail,At Risk,2025-11-05T00:00:00+00:00,2025-11-05T00:00:00+00:00
+SYN-CUST-000034,Fictional Customer 0034,synthetic.customer.0034@example.invalid,+1-202-555-0133,Retail,At Risk,2025-11-06T00:00:00+00:00,2025-11-06T00:00:00+00:00
+SYN-CUST-000035,Fictional Customer 0035,synthetic.customer.0035@example.invalid,+1-202-555-0134,Retail,Active,2025-11-07T00:00:00+00:00,2025-11-07T00:00:00+00:00
+SYN-CUST-000036,Fictional Customer 0036,synthetic.customer.0036@example.invalid,+1-202-555-0135,Retail,Active,2025-11-08T00:00:00+00:00,2025-11-08T00:00:00+00:00
+SYN-CUST-000037,Fictional Customer 0037,synthetic.customer.0037@example.invalid,+1-202-555-0136,Retail,Active,2025-11-09T00:00:00+00:00,2025-11-09T00:00:00+00:00
+SYN-CUST-000038,Fictional Customer 0038,synthetic.customer.0038@example.invalid,+1-202-555-0137,Retail,Active,2025-11-10T00:00:00+00:00,2025-11-10T00:00:00+00:00
+SYN-CUST-000039,Fictional Customer 0039,synthetic.customer.0039@example.invalid,+1-202-555-0138,Retail,At Risk,2025-11-11T00:00:00+00:00,2025-11-11T00:00:00+00:00
+SYN-CUST-000040,Fictional Customer 0040,synthetic.customer.0040@example.invalid,+1-202-555-0139,Premium,Inactive,2025-11-12T00:00:00+00:00,2025-11-12T00:00:00+00:00
+SYN-CUST-000041,Fictional Customer 0041,synthetic.customer.0041@example.invalid,+1-202-555-0140,Retail,Active,2025-11-13T00:00:00+00:00,2025-11-13T00:00:00+00:00
+SYN-CUST-000042,Fictional Customer 0042,synthetic.customer.0042@example.invalid,+1-202-555-0141,Retail,Inactive,2025-11-14T00:00:00+00:00,2025-11-14T00:00:00+00:00
+SYN-CUST-000043,Fictional Customer 0043,synthetic.customer.0043@example.invalid,+1-202-555-0142,Retail,Active,2025-11-15T00:00:00+00:00,2025-11-15T00:00:00+00:00
+SYN-CUST-000044,Fictional Customer 0044,synthetic.customer.0044@example.invalid,+1-202-555-0143,Retail,Active,2025-11-16T00:00:00+00:00,2025-11-16T00:00:00+00:00
+SYN-CUST-000045,Fictional Customer 0045,synthetic.customer.0045@example.invalid,+1-202-555-0144,Premium,Active,2025-11-17T00:00:00+00:00,2025-11-17T00:00:00+00:00
+SYN-CUST-000046,Fictional Customer 0046,synthetic.customer.0046@example.invalid,+1-202-555-0145,Retail,Inactive,2025-11-18T00:00:00+00:00,2025-11-18T00:00:00+00:00
+SYN-CUST-000047,Fictional Customer 0047,synthetic.customer.0047@example.invalid,+1-202-555-0146,Retail,Active,2025-11-19T00:00:00+00:00,2025-11-19T00:00:00+00:00
+SYN-CUST-000048,Fictional Customer 0048,synthetic.customer.0048@example.invalid,+1-202-555-0147,Business,Active,2025-11-20T00:00:00+00:00,2025-11-20T00:00:00+00:00
+SYN-CUST-000049,Fictional Customer 0049,synthetic.customer.0049@example.invalid,+1-202-555-0148,Retail,Inactive,2025-11-21T00:00:00+00:00,2025-11-21T00:00:00+00:00
+SYN-CUST-000050,Fictional Customer 0050,synthetic.customer.0050@example.invalid,+1-202-555-0149,Retail,At Risk,2025-11-22T00:00:00+00:00,2025-11-22T00:00:00+00:00
+SYN-CUST-000051,Fictional Customer 0051,synthetic.customer.0051@example.invalid,+1-202-555-0150,Retail,Active,2025-11-23T00:00:00+00:00,2025-11-23T00:00:00+00:00
+SYN-CUST-000052,Fictional Customer 0052,synthetic.customer.0052@example.invalid,+1-202-555-0151,Retail,Active,2025-11-24T00:00:00+00:00,2025-11-24T00:00:00+00:00
+SYN-CUST-000053,Fictional Customer 0053,synthetic.customer.0053@example.invalid,+1-202-555-0152,Retail,Active,2025-11-25T00:00:00+00:00,2025-11-25T00:00:00+00:00
+SYN-CUST-000054,Fictional Customer 0054,synthetic.customer.0054@example.invalid,+1-202-555-0153,Retail,Active,2025-11-26T00:00:00+00:00,2025-11-26T00:00:00+00:00
+SYN-CUST-000055,Fictional Customer 0055,synthetic.customer.0055@example.invalid,+1-202-555-0154,Retail,Active,2025-11-27T00:00:00+00:00,2025-11-27T00:00:00+00:00
+SYN-CUST-000056,Fictional Customer 0056,synthetic.customer.0056@example.invalid,+1-202-555-0155,Retail,Active,2025-11-28T00:00:00+00:00,2025-11-28T00:00:00+00:00
+SYN-CUST-000057,Fictional Customer 0057,synthetic.customer.0057@example.invalid,+1-202-555-0156,Retail,Active,2025-11-29T00:00:00+00:00,2025-11-29T00:00:00+00:00
+SYN-CUST-000058,Fictional Customer 0058,synthetic.customer.0058@example.invalid,+1-202-555-0157,Retail,Inactive,2025-11-01T00:00:00+00:00,2025-11-01T00:00:00+00:00
+SYN-CUST-000059,Fictional Customer 0059,synthetic.customer.0059@example.invalid,+1-202-555-0158,Retail,Active,2025-11-02T00:00:00+00:00,2025-11-02T00:00:00+00:00
+SYN-CUST-000060,Fictional Customer 0060,synthetic.customer.0060@example.invalid,+1-202-555-0159,Retail,Active,2025-11-03T00:00:00+00:00,2025-11-03T00:00:00+00:00
+SYN-CUST-000061,Fictional Customer 0061,synthetic.customer.0061@example.invalid,+1-202-555-0160,Retail,Active,2025-11-04T00:00:00+00:00,2025-11-04T00:00:00+00:00
+SYN-CUST-000062,Fictional Customer 0062,synthetic.customer.0062@example.invalid,+1-202-555-0161,Premium,Active,2025-11-05T00:00:00+00:00,2025-11-05T00:00:00+00:00
+SYN-CUST-000063,Fictional Customer 0063,synthetic.customer.0063@example.invalid,+1-202-555-0162,Retail,Active,2025-11-06T00:00:00+00:00,2025-11-06T00:00:00+00:00
+SYN-CUST-000064,Fictional Customer 0064,synthetic.customer.0064@example.invalid,+1-202-555-0163,Premium,Active,2025-11-07T00:00:00+00:00,2025-11-07T00:00:00+00:00
+SYN-CUST-000065,Fictional Customer 0065,synthetic.customer.0065@example.invalid,+1-202-555-0164,Retail,Active,2025-11-08T00:00:00+00:00,2025-11-08T00:00:00+00:00
+SYN-CUST-000066,Fictional Customer 0066,synthetic.customer.0066@example.invalid,+1-202-555-0165,Retail,Inactive,2025-11-09T00:00:00+00:00,2025-11-09T00:00:00+00:00
+SYN-CUST-000067,Fictional Customer 0067,synthetic.customer.0067@example.invalid,+1-202-555-0166,Premium,Active,2025-11-10T00:00:00+00:00,2025-11-10T00:00:00+00:00
+SYN-CUST-000068,Fictional Customer 0068,synthetic.customer.0068@example.invalid,+1-202-555-0167,Retail,At Risk,2025-11-11T00:00:00+00:00,2025-11-11T00:00:00+00:00
+SYN-CUST-000069,Fictional Customer 0069,synthetic.customer.0069@example.invalid,+1-202-555-0168,Retail,Active,2025-11-12T00:00:00+00:00,2025-11-12T00:00:00+00:00
+SYN-CUST-000070,Fictional Customer 0070,synthetic.customer.0070@example.invalid,+1-202-555-0169,Premium,Active,2025-11-13T00:00:00+00:00,2025-11-13T00:00:00+00:00
+SYN-CUST-000071,Fictional Customer 0071,synthetic.customer.0071@example.invalid,+1-202-555-0170,Retail,Inactive,2025-11-14T00:00:00+00:00,2025-11-14T00:00:00+00:00
+SYN-CUST-000072,Fictional Customer 0072,synthetic.customer.0072@example.invalid,+1-202-555-0171,Business,Active,2025-11-15T00:00:00+00:00,2025-11-15T00:00:00+00:00
+SYN-CUST-000073,Fictional Customer 0073,synthetic.customer.0073@example.invalid,+1-202-555-0172,Business,Inactive,2025-11-16T00:00:00+00:00,2025-11-16T00:00:00+00:00
+SYN-CUST-000074,Fictional Customer 0074,synthetic.customer.0074@example.invalid,+1-202-555-0173,Retail,At Risk,2025-11-17T00:00:00+00:00,2025-11-17T00:00:00+00:00
+SYN-CUST-000075,Fictional Customer 0075,synthetic.customer.0075@example.invalid,+1-202-555-0174,Retail,Inactive,2025-11-18T00:00:00+00:00,2025-11-18T00:00:00+00:00
+SYN-CUST-000076,Fictional Customer 0076,synthetic.customer.0076@example.invalid,+1-202-555-0175,Premium,At Risk,2025-11-19T00:00:00+00:00,2025-11-19T00:00:00+00:00
+SYN-CUST-000077,Fictional Customer 0077,synthetic.customer.0077@example.invalid,+1-202-555-0176,Retail,Active,2025-11-20T00:00:00+00:00,2025-11-20T00:00:00+00:00
+SYN-CUST-000078,Fictional Customer 0078,synthetic.customer.0078@example.invalid,+1-202-555-0177,Retail,Active,2025-11-21T00:00:00+00:00,2025-11-21T00:00:00+00:00
+SYN-CUST-000079,Fictional Customer 0079,synthetic.customer.0079@example.invalid,+1-202-555-0178,Retail,Active,2025-11-22T00:00:00+00:00,2025-11-22T00:00:00+00:00
+SYN-CUST-000080,Fictional Customer 0080,synthetic.customer.0080@example.invalid,+1-202-555-0179,Retail,Active,2025-11-23T00:00:00+00:00,2025-11-23T00:00:00+00:00
+SYN-CUST-000081,Fictional Customer 0081,synthetic.customer.0081@example.invalid,+1-202-555-0180,Retail,Active,2025-11-24T00:00:00+00:00,2025-11-24T00:00:00+00:00
+SYN-CUST-000082,Fictional Customer 0082,synthetic.customer.0082@example.invalid,+1-202-555-0181,Retail,Active,2025-11-25T00:00:00+00:00,2025-11-25T00:00:00+00:00
+SYN-CUST-000083,Fictional Customer 0083,synthetic.customer.0083@example.invalid,+1-202-555-0182,Premium,Active,2025-11-26T00:00:00+00:00,2025-11-26T00:00:00+00:00
+SYN-CUST-000084,Fictional Customer 0084,synthetic.customer.0084@example.invalid,+1-202-555-0183,Business,Active,2025-11-27T00:00:00+00:00,2025-11-27T00:00:00+00:00
+SYN-CUST-000085,Fictional Customer 0085,synthetic.customer.0085@example.invalid,+1-202-555-0184,Retail,Active,2025-11-28T00:00:00+00:00,2025-11-28T00:00:00+00:00
+SYN-CUST-000086,Fictional Customer 0086,synthetic.customer.0086@example.invalid,+1-202-555-0185,Business,Inactive,2025-11-29T00:00:00+00:00,2025-11-29T00:00:00+00:00
+SYN-CUST-000087,Fictional Customer 0087,synthetic.customer.0087@example.invalid,+1-202-555-0186,Retail,Active,2025-11-01T00:00:00+00:00,2025-11-01T00:00:00+00:00
+SYN-CUST-000088,Fictional Customer 0088,synthetic.customer.0088@example.invalid,+1-202-555-0187,Retail,Active,2025-11-02T00:00:00+00:00,2025-11-02T00:00:00+00:00
+SYN-CUST-000089,Fictional Customer 0089,synthetic.customer.0089@example.invalid,+1-202-555-0188,Retail,Active,2025-11-03T00:00:00+00:00,2025-11-03T00:00:00+00:00
+SYN-CUST-000090,Fictional Customer 0090,synthetic.customer.0090@example.invalid,+1-202-555-0189,Retail,Active,2025-11-04T00:00:00+00:00,2025-11-04T00:00:00+00:00
+SYN-CUST-000091,Fictional Customer 0091,synthetic.customer.0091@example.invalid,+1-202-555-0190,Premium,Active,2025-11-05T00:00:00+00:00,2025-11-05T00:00:00+00:00
+SYN-CUST-000092,Fictional Customer 0092,synthetic.customer.0092@example.invalid,+1-202-555-0191,Retail,Active,2025-11-06T00:00:00+00:00,2025-11-06T00:00:00+00:00
+SYN-CUST-000093,Fictional Customer 0093,synthetic.customer.0093@example.invalid,+1-202-555-0192,Retail,At Risk,2025-11-07T00:00:00+00:00,2025-11-07T00:00:00+00:00
+SYN-CUST-000094,Fictional Customer 0094,synthetic.customer.0094@example.invalid,+1-202-555-0193,Retail,Inactive,2025-11-08T00:00:00+00:00,2025-11-08T00:00:00+00:00
+SYN-CUST-000095,Fictional Customer 0095,synthetic.customer.0095@example.invalid,+1-202-555-0194,Premium,Active,2025-11-09T00:00:00+00:00,2025-11-09T00:00:00+00:00
+SYN-CUST-000096,Fictional Customer 0096,synthetic.customer.0096@example.invalid,+1-202-555-0195,Premium,Inactive,2025-11-10T00:00:00+00:00,2025-11-10T00:00:00+00:00
+SYN-CUST-000097,Fictional Customer 0097,synthetic.customer.0097@example.invalid,+1-202-555-0196,Premium,Active,2025-11-11T00:00:00+00:00,2025-11-11T00:00:00+00:00
+SYN-CUST-000098,Fictional Customer 0098,synthetic.customer.0098@example.invalid,+1-202-555-0197,Retail,Active,2025-11-12T00:00:00+00:00,2025-11-12T00:00:00+00:00
+SYN-CUST-000099,Fictional Customer 0099,synthetic.customer.0099@example.invalid,+1-202-555-0198,Business,Active,2025-11-13T00:00:00+00:00,2025-11-13T00:00:00+00:00
+SYN-CUST-000100,Fictional Customer 0100,synthetic.customer.0100@example.invalid,+1-202-555-0199,Premium,Active,2025-11-14T00:00:00+00:00,2025-11-14T00:00:00+00:00
+SYN-CUST-000101,Fictional Customer 0101,synthetic.customer.0101@example.invalid,+1-202-555-0100,Retail,Active,2025-11-15T00:00:00+00:00,2025-11-15T00:00:00+00:00
+SYN-CUST-000102,Fictional Customer 0102,synthetic.customer.0102@example.invalid,+1-202-555-0101,Retail,At Risk,2025-11-16T00:00:00+00:00,2025-11-16T00:00:00+00:00
+SYN-CUST-000103,Fictional Customer 0103,synthetic.customer.0103@example.invalid,+1-202-555-0102,Retail,Active,2025-11-17T00:00:00+00:00,2025-11-17T00:00:00+00:00
+SYN-CUST-000104,Fictional Customer 0104,synthetic.customer.0104@example.invalid,+1-202-555-0103,Premium,Active,2025-11-18T00:00:00+00:00,2025-11-18T00:00:00+00:00
+SYN-CUST-000105,Fictional Customer 0105,synthetic.customer.0105@example.invalid,+1-202-555-0104,Retail,At Risk,2025-11-19T00:00:00+00:00,2025-11-19T00:00:00+00:00
+SYN-CUST-000106,Fictional Customer 0106,synthetic.customer.0106@example.invalid,+1-202-555-0105,Premium,Active,2025-11-20T00:00:00+00:00,2025-11-20T00:00:00+00:00
+SYN-CUST-000107,Fictional Customer 0107,synthetic.customer.0107@example.invalid,+1-202-555-0106,Retail,Inactive,2025-11-21T00:00:00+00:00,2025-11-21T00:00:00+00:00
+SYN-CUST-000108,Fictional Customer 0108,synthetic.customer.0108@example.invalid,+1-202-555-0107,Premium,Inactive,2025-11-22T00:00:00+00:00,2025-11-22T00:00:00+00:00
+SYN-CUST-000109,Fictional Customer 0109,synthetic.customer.0109@example.invalid,+1-202-555-0108,Retail,Inactive,2025-11-23T00:00:00+00:00,2025-11-23T00:00:00+00:00
+SYN-CUST-000110,Fictional Customer 0110,synthetic.customer.0110@example.invalid,+1-202-555-0109,Retail,Active,2025-11-24T00:00:00+00:00,2025-11-24T00:00:00+00:00
+SYN-CUST-000111,Fictional Customer 0111,synthetic.customer.0111@example.invalid,+1-202-555-0110,Retail,Active,2025-11-25T00:00:00+00:00,2025-11-25T00:00:00+00:00
+SYN-CUST-000112,Fictional Customer 0112,synthetic.customer.0112@example.invalid,+1-202-555-0111,Retail,Inactive,2025-11-26T00:00:00+00:00,2025-11-26T00:00:00+00:00
+SYN-CUST-000113,Fictional Customer 0113,synthetic.customer.0113@example.invalid,+1-202-555-0112,Retail,Inactive,2025-11-27T00:00:00+00:00,2025-11-27T00:00:00+00:00
+SYN-CUST-000114,Fictional Customer 0114,synthetic.customer.0114@example.invalid,+1-202-555-0113,Retail,At Risk,2025-11-28T00:00:00+00:00,2025-11-28T00:00:00+00:00
+SYN-CUST-000115,Fictional Customer 0115,synthetic.customer.0115@example.invalid,+1-202-555-0114,Retail,Active,2025-11-29T00:00:00+00:00,2025-11-29T00:00:00+00:00
+SYN-CUST-000116,Fictional Customer 0116,synthetic.customer.0116@example.invalid,+1-202-555-0115,Retail,At Risk,2025-11-01T00:00:00+00:00,2025-11-01T00:00:00+00:00
+SYN-CUST-000117,Fictional Customer 0117,synthetic.customer.0117@example.invalid,+1-202-555-0116,Retail,At Risk,2025-11-02T00:00:00+00:00,2025-11-02T00:00:00+00:00
+SYN-CUST-000118,Fictional Customer 0118,synthetic.customer.0118@example.invalid,+1-202-555-0117,Retail,Inactive,2025-11-03T00:00:00+00:00,2025-11-03T00:00:00+00:00
+SYN-CUST-000119,Fictional Customer 0119,synthetic.customer.0119@example.invalid,+1-202-555-0118,Retail,Inactive,2025-11-04T00:00:00+00:00,2025-11-04T00:00:00+00:00
+SYN-CUST-000120,Fictional Customer 0120,synthetic.customer.0120@example.invalid,+1-202-555-0119,Premium,At Risk,2025-11-05T00:00:00+00:00,2025-11-05T00:00:00+00:00
+SYN-CUST-000121,Fictional Customer 0121,synthetic.customer.0121@example.invalid,+1-202-555-0120,Retail,Active,2025-11-06T00:00:00+00:00,2025-11-06T00:00:00+00:00
+SYN-CUST-000122,Fictional Customer 0122,synthetic.customer.0122@example.invalid,+1-202-555-0121,Retail,At Risk,2025-11-07T00:00:00+00:00,2025-11-07T00:00:00+00:00
+SYN-CUST-000123,Fictional Customer 0123,synthetic.customer.0123@example.invalid,+1-202-555-0122,Premium,Active,2025-11-08T00:00:00+00:00,2025-11-08T00:00:00+00:00
+SYN-CUST-000124,Fictional Customer 0124,synthetic.customer.0124@example.invalid,+1-202-555-0123,Premium,Inactive,2025-11-09T00:00:00+00:00,2025-11-09T00:00:00+00:00
+SYN-CUST-000125,Fictional Customer 0125,synthetic.customer.0125@example.invalid,+1-202-555-0124,Retail,Active,2025-11-10T00:00:00+00:00,2025-11-10T00:00:00+00:00
+SYN-CUST-000126,Fictional Customer 0126,synthetic.customer.0126@example.invalid,+1-202-555-0125,Retail,Active,2025-11-11T00:00:00+00:00,2025-11-11T00:00:00+00:00
+SYN-CUST-000127,Fictional Customer 0127,synthetic.customer.0127@example.invalid,+1-202-555-0126,Premium,Active,2025-11-12T00:00:00+00:00,2025-11-12T00:00:00+00:00
+SYN-CUST-000128,Fictional Customer 0128,synthetic.customer.0128@example.invalid,+1-202-555-0127,Retail,Active,2025-11-13T00:00:00+00:00,2025-11-13T00:00:00+00:00
+SYN-CUST-000129,Fictional Customer 0129,synthetic.customer.0129@example.invalid,+1-202-555-0128,Premium,Active,2025-11-14T00:00:00+00:00,2025-11-14T00:00:00+00:00
+SYN-CUST-000130,Fictional Customer 0130,synthetic.customer.0130@example.invalid,+1-202-555-0129,Retail,Active,2025-11-15T00:00:00+00:00,2025-11-15T00:00:00+00:00
+SYN-CUST-000131,Fictional Customer 0131,synthetic.customer.0131@example.invalid,+1-202-555-0130,Premium,Active,2025-11-16T00:00:00+00:00,2025-11-16T00:00:00+00:00
+SYN-CUST-000132,Fictional Customer 0132,synthetic.customer.0132@example.invalid,+1-202-555-0131,Premium,Active,2025-11-17T00:00:00+00:00,2025-11-17T00:00:00+00:00
+SYN-CUST-000133,Fictional Customer 0133,synthetic.customer.0133@example.invalid,+1-202-555-0132,Retail,Active,2025-11-18T00:00:00+00:00,2025-11-18T00:00:00+00:00
+SYN-CUST-000134,Fictional Customer 0134,synthetic.customer.0134@example.invalid,+1-202-555-0133,Premium,Active,2025-11-19T00:00:00+00:00,2025-11-19T00:00:00+00:00
+SYN-CUST-000135,Fictional Customer 0135,synthetic.customer.0135@example.invalid,+1-202-555-0134,Retail,Active,2025-11-20T00:00:00+00:00,2025-11-20T00:00:00+00:00
+SYN-CUST-000136,Fictional Customer 0136,synthetic.customer.0136@example.invalid,+1-202-555-0135,Retail,Inactive,2025-11-21T00:00:00+00:00,2025-11-21T00:00:00+00:00
+SYN-CUST-000137,Fictional Customer 0137,synthetic.customer.0137@example.invalid,+1-202-555-0136,Retail,Active,2025-11-22T00:00:00+00:00,2025-11-22T00:00:00+00:00
+SYN-CUST-000138,Fictional Customer 0138,synthetic.customer.0138@example.invalid,+1-202-555-0137,Premium,Active,2025-11-23T00:00:00+00:00,2025-11-23T00:00:00+00:00
+SYN-CUST-000139,Fictional Customer 0139,synthetic.customer.0139@example.invalid,+1-202-555-0138,Retail,Active,2025-11-24T00:00:00+00:00,2025-11-24T00:00:00+00:00
+SYN-CUST-000140,Fictional Customer 0140,synthetic.customer.0140@example.invalid,+1-202-555-0139,Retail,Active,2025-11-25T00:00:00+00:00,2025-11-25T00:00:00+00:00
+SYN-CUST-000141,Fictional Customer 0141,synthetic.customer.0141@example.invalid,+1-202-555-0140,Premium,Active,2025-11-26T00:00:00+00:00,2025-11-26T00:00:00+00:00
+SYN-CUST-000142,Fictional Customer 0142,synthetic.customer.0142@example.invalid,+1-202-555-0141,Retail,Active,2025-11-27T00:00:00+00:00,2025-11-27T00:00:00+00:00
+SYN-CUST-000143,Fictional Customer 0143,synthetic.customer.0143@example.invalid,+1-202-555-0142,Premium,Active,2025-11-28T00:00:00+00:00,2025-11-28T00:00:00+00:00
+SYN-CUST-000144,Fictional Customer 0144,synthetic.customer.0144@example.invalid,+1-202-555-0143,Premium,Inactive,2025-11-29T00:00:00+00:00,2025-11-29T00:00:00+00:00
+SYN-CUST-000145,Fictional Customer 0145,synthetic.customer.0145@example.invalid,+1-202-555-0144,Business,Active,2025-11-01T00:00:00+00:00,2025-11-01T00:00:00+00:00
+SYN-CUST-000146,Fictional Customer 0146,synthetic.customer.0146@example.invalid,+1-202-555-0145,Retail,Active,2025-11-02T00:00:00+00:00,2025-11-02T00:00:00+00:00
+SYN-CUST-000147,Fictional Customer 0147,synthetic.customer.0147@example.invalid,+1-202-555-0146,Retail,Active,2025-11-03T00:00:00+00:00,2025-11-03T00:00:00+00:00
+SYN-CUST-000148,Fictional Customer 0148,synthetic.customer.0148@example.invalid,+1-202-555-0147,Retail,Active,2025-11-04T00:00:00+00:00,2025-11-04T00:00:00+00:00
+SYN-CUST-000149,Fictional Customer 0149,synthetic.customer.0149@example.invalid,+1-202-555-0148,Retail,Active,2025-11-05T00:00:00+00:00,2025-11-05T00:00:00+00:00
+SYN-CUST-000150,Fictional Customer 0150,synthetic.customer.0150@example.invalid,+1-202-555-0149,Premium,Active,2025-11-06T00:00:00+00:00,2025-11-06T00:00:00+00:00
+SYN-CUST-000151,Fictional Customer 0151,synthetic.customer.0151@example.invalid,+1-202-555-0150,Premium,Active,2025-11-07T00:00:00+00:00,2025-11-07T00:00:00+00:00
+SYN-CUST-000152,Fictional Customer 0152,synthetic.customer.0152@example.invalid,+1-202-555-0151,Retail,Active,2025-11-08T00:00:00+00:00,2025-11-08T00:00:00+00:00
+SYN-CUST-000153,Fictional Customer 0153,synthetic.customer.0153@example.invalid,+1-202-555-0152,Retail,Active,2025-11-09T00:00:00+00:00,2025-11-09T00:00:00+00:00
+SYN-CUST-000154,Fictional Customer 0154,synthetic.customer.0154@example.invalid,+1-202-555-0153,Retail,At Risk,2025-11-10T00:00:00+00:00,2025-11-10T00:00:00+00:00
+SYN-CUST-000155,Fictional Customer 0155,synthetic.customer.0155@example.invalid,+1-202-555-0154,Premium,Inactive,2025-11-11T00:00:00+00:00,2025-11-11T00:00:00+00:00
+SYN-CUST-000156,Fictional Customer 0156,synthetic.customer.0156@example.invalid,+1-202-555-0155,Premium,Active,2025-11-12T00:00:00+00:00,2025-11-12T00:00:00+00:00
+SYN-CUST-000157,Fictional Customer 0157,synthetic.customer.0157@example.invalid,+1-202-555-0156,Retail,Active,2025-11-13T00:00:00+00:00,2025-11-13T00:00:00+00:00
+SYN-CUST-000158,Fictional Customer 0158,synthetic.customer.0158@example.invalid,+1-202-555-0157,Business,At Risk,2025-11-14T00:00:00+00:00,2025-11-14T00:00:00+00:00
+SYN-CUST-000159,Fictional Customer 0159,synthetic.customer.0159@example.invalid,+1-202-555-0158,Retail,Inactive,2025-11-15T00:00:00+00:00,2025-11-15T00:00:00+00:00
+SYN-CUST-000160,Fictional Customer 0160,synthetic.customer.0160@example.invalid,+1-202-555-0159,Retail,At Risk,2025-11-16T00:00:00+00:00,2025-11-16T00:00:00+00:00
+SYN-CUST-000161,Fictional Customer 0161,synthetic.customer.0161@example.invalid,+1-202-555-0160,Retail,Active,2025-11-17T00:00:00+00:00,2025-11-17T00:00:00+00:00
+SYN-CUST-000162,Fictional Customer 0162,synthetic.customer.0162@example.invalid,+1-202-555-0161,Retail,Active,2025-11-18T00:00:00+00:00,2025-11-18T00:00:00+00:00
+SYN-CUST-000163,Fictional Customer 0163,synthetic.customer.0163@example.invalid,+1-202-555-0162,Retail,Inactive,2025-11-19T00:00:00+00:00,2025-11-19T00:00:00+00:00
+SYN-CUST-000164,Fictional Customer 0164,synthetic.customer.0164@example.invalid,+1-202-555-0163,Retail,Active,2025-11-20T00:00:00+00:00,2025-11-20T00:00:00+00:00
+SYN-CUST-000165,Fictional Customer 0165,synthetic.customer.0165@example.invalid,+1-202-555-0164,Retail,Inactive,2025-11-21T00:00:00+00:00,2025-11-21T00:00:00+00:00
+SYN-CUST-000166,Fictional Customer 0166,synthetic.customer.0166@example.invalid,+1-202-555-0165,Retail,Active,2025-11-22T00:00:00+00:00,2025-11-22T00:00:00+00:00
+SYN-CUST-000167,Fictional Customer 0167,synthetic.customer.0167@example.invalid,+1-202-555-0166,Business,Active,2025-11-23T00:00:00+00:00,2025-11-23T00:00:00+00:00
+SYN-CUST-000168,Fictional Customer 0168,synthetic.customer.0168@example.invalid,+1-202-555-0167,Premium,At Risk,2025-11-24T00:00:00+00:00,2025-11-24T00:00:00+00:00
+SYN-CUST-000169,Fictional Customer 0169,synthetic.customer.0169@example.invalid,+1-202-555-0168,Retail,Active,2025-11-25T00:00:00+00:00,2025-11-25T00:00:00+00:00
+SYN-CUST-000170,Fictional Customer 0170,synthetic.customer.0170@example.invalid,+1-202-555-0169,Retail,Inactive,2025-11-26T00:00:00+00:00,2025-11-26T00:00:00+00:00
+SYN-CUST-000171,Fictional Customer 0171,synthetic.customer.0171@example.invalid,+1-202-555-0170,Retail,Active,2025-11-27T00:00:00+00:00,2025-11-27T00:00:00+00:00
+SYN-CUST-000172,Fictional Customer 0172,synthetic.customer.0172@example.invalid,+1-202-555-0171,Retail,Active,2025-11-28T00:00:00+00:00,2025-11-28T00:00:00+00:00
+SYN-CUST-000173,Fictional Customer 0173,synthetic.customer.0173@example.invalid,+1-202-555-0172,Business,Inactive,2025-11-29T00:00:00+00:00,2025-11-29T00:00:00+00:00
+SYN-CUST-000174,Fictional Customer 0174,synthetic.customer.0174@example.invalid,+1-202-555-0173,Business,Inactive,2025-11-01T00:00:00+00:00,2025-11-01T00:00:00+00:00
+SYN-CUST-000175,Fictional Customer 0175,synthetic.customer.0175@example.invalid,+1-202-555-0174,Retail,Active,2025-11-02T00:00:00+00:00,2025-11-02T00:00:00+00:00
+SYN-CUST-000176,Fictional Customer 0176,synthetic.customer.0176@example.invalid,+1-202-555-0175,Retail,Active,2025-11-03T00:00:00+00:00,2025-11-03T00:00:00+00:00
+SYN-CUST-000177,Fictional Customer 0177,synthetic.customer.0177@example.invalid,+1-202-555-0176,Premium,At Risk,2025-11-04T00:00:00+00:00,2025-11-04T00:00:00+00:00
+SYN-CUST-000178,Fictional Customer 0178,synthetic.customer.0178@example.invalid,+1-202-555-0177,Business,At Risk,2025-11-05T00:00:00+00:00,2025-11-05T00:00:00+00:00
+SYN-CUST-000179,Fictional Customer 0179,synthetic.customer.0179@example.invalid,+1-202-555-0178,Retail,Active,2025-11-06T00:00:00+00:00,2025-11-06T00:00:00+00:00
+SYN-CUST-000180,Fictional Customer 0180,synthetic.customer.0180@example.invalid,+1-202-555-0179,Retail,At Risk,2025-11-07T00:00:00+00:00,2025-11-07T00:00:00+00:00
+SYN-CUST-000181,Fictional Customer 0181,synthetic.customer.0181@example.invalid,+1-202-555-0180,Retail,Inactive,2025-11-08T00:00:00+00:00,2025-11-08T00:00:00+00:00
+SYN-CUST-000182,Fictional Customer 0182,synthetic.customer.0182@example.invalid,+1-202-555-0181,Retail,Active,2025-11-09T00:00:00+00:00,2025-11-09T00:00:00+00:00
+SYN-CUST-000183,Fictional Customer 0183,synthetic.customer.0183@example.invalid,+1-202-555-0182,Retail,Inactive,2025-11-10T00:00:00+00:00,2025-11-10T00:00:00+00:00
+SYN-CUST-000184,Fictional Customer 0184,synthetic.customer.0184@example.invalid,+1-202-555-0183,Business,Active,2025-11-11T00:00:00+00:00,2025-11-11T00:00:00+00:00
+SYN-CUST-000185,Fictional Customer 0185,synthetic.customer.0185@example.invalid,+1-202-555-0184,Retail,Active,2025-11-12T00:00:00+00:00,2025-11-12T00:00:00+00:00
+SYN-CUST-000186,Fictional Customer 0186,synthetic.customer.0186@example.invalid,+1-202-555-0185,Retail,Active,2025-11-13T00:00:00+00:00,2025-11-13T00:00:00+00:00
+SYN-CUST-000187,Fictional Customer 0187,synthetic.customer.0187@example.invalid,+1-202-555-0186,Retail,Active,2025-11-14T00:00:00+00:00,2025-11-14T00:00:00+00:00
+SYN-CUST-000188,Fictional Customer 0188,synthetic.customer.0188@example.invalid,+1-202-555-0187,Retail,Active,2025-11-15T00:00:00+00:00,2025-11-15T00:00:00+00:00
+SYN-CUST-000189,Fictional Customer 0189,synthetic.customer.0189@example.invalid,+1-202-555-0188,Retail,Active,2025-11-16T00:00:00+00:00,2025-11-16T00:00:00+00:00
+SYN-CUST-000190,Fictional Customer 0190,synthetic.customer.0190@example.invalid,+1-202-555-0189,Premium,Active,2025-11-17T00:00:00+00:00,2025-11-17T00:00:00+00:00
+SYN-CUST-000191,Fictional Customer 0191,synthetic.customer.0191@example.invalid,+1-202-555-0190,Retail,Active,2025-11-18T00:00:00+00:00,2025-11-18T00:00:00+00:00
+SYN-CUST-000192,Fictional Customer 0192,synthetic.customer.0192@example.invalid,+1-202-555-0191,Retail,Active,2025-11-19T00:00:00+00:00,2025-11-19T00:00:00+00:00
+SYN-CUST-000193,Fictional Customer 0193,synthetic.customer.0193@example.invalid,+1-202-555-0192,Business,At Risk,2025-11-20T00:00:00+00:00,2025-11-20T00:00:00+00:00
+SYN-CUST-000194,Fictional Customer 0194,synthetic.customer.0194@example.invalid,+1-202-555-0193,Retail,Active,2025-11-21T00:00:00+00:00,2025-11-21T00:00:00+00:00
+SYN-CUST-000195,Fictional Customer 0195,synthetic.customer.0195@example.invalid,+1-202-555-0194,Retail,Active,2025-11-22T00:00:00+00:00,2025-11-22T00:00:00+00:00
+SYN-CUST-000196,Fictional Customer 0196,synthetic.customer.0196@example.invalid,+1-202-555-0195,Retail,Active,2025-11-23T00:00:00+00:00,2025-11-23T00:00:00+00:00
+SYN-CUST-000197,Fictional Customer 0197,synthetic.customer.0197@example.invalid,+1-202-555-0196,Retail,Active,2025-11-24T00:00:00+00:00,2025-11-24T00:00:00+00:00
+SYN-CUST-000198,Fictional Customer 0198,synthetic.customer.0198@example.invalid,+1-202-555-0197,Retail,At Risk,2025-11-25T00:00:00+00:00,2025-11-25T00:00:00+00:00
+SYN-CUST-000199,Fictional Customer 0199,synthetic.customer.0199@example.invalid,+1-202-555-0198,Retail,At Risk,2025-11-26T00:00:00+00:00,2025-11-26T00:00:00+00:00
+SYN-CUST-000200,Fictional Customer 0200,synthetic.customer.0200@example.invalid,+1-202-555-0199,Retail,Active,2025-11-27T00:00:00+00:00,2025-11-27T00:00:00+00:00
+SYN-CUST-000201,Fictional Customer 0201,synthetic.customer.0201@example.invalid,+1-202-555-0100,Retail,Active,2025-11-28T00:00:00+00:00,2025-11-28T00:00:00+00:00
+SYN-CUST-000202,Fictional Customer 0202,synthetic.customer.0202@example.invalid,+1-202-555-0101,Retail,Active,2025-11-29T00:00:00+00:00,2025-11-29T00:00:00+00:00
+SYN-CUST-000203,Fictional Customer 0203,synthetic.customer.0203@example.invalid,+1-202-555-0102,Business,Active,2025-11-01T00:00:00+00:00,2025-11-01T00:00:00+00:00
+SYN-CUST-000204,Fictional Customer 0204,synthetic.customer.0204@example.invalid,+1-202-555-0103,Business,Inactive,2025-11-02T00:00:00+00:00,2025-11-02T00:00:00+00:00
+SYN-CUST-000205,Fictional Customer 0205,synthetic.customer.0205@example.invalid,+1-202-555-0104,Retail,Active,2025-11-03T00:00:00+00:00,2025-11-03T00:00:00+00:00
+SYN-CUST-000206,Fictional Customer 0206,synthetic.customer.0206@example.invalid,+1-202-555-0105,Premium,Active,2025-11-04T00:00:00+00:00,2025-11-04T00:00:00+00:00
+SYN-CUST-000207,Fictional Customer 0207,synthetic.customer.0207@example.invalid,+1-202-555-0106,Business,Inactive,2025-11-05T00:00:00+00:00,2025-11-05T00:00:00+00:00
+SYN-CUST-000208,Fictional Customer 0208,synthetic.customer.0208@example.invalid,+1-202-555-0107,Premium,Active,2025-11-06T00:00:00+00:00,2025-11-06T00:00:00+00:00
+SYN-CUST-000209,Fictional Customer 0209,synthetic.customer.0209@example.invalid,+1-202-555-0108,Retail,Active,2025-11-07T00:00:00+00:00,2025-11-07T00:00:00+00:00
+SYN-CUST-000210,Fictional Customer 0210,synthetic.customer.0210@example.invalid,+1-202-555-0109,Premium,Inactive,2025-11-08T00:00:00+00:00,2025-11-08T00:00:00+00:00
+SYN-CUST-000211,Fictional Customer 0211,synthetic.customer.0211@example.invalid,+1-202-555-0110,Retail,Active,2025-11-09T00:00:00+00:00,2025-11-09T00:00:00+00:00
+SYN-CUST-000212,Fictional Customer 0212,synthetic.customer.0212@example.invalid,+1-202-555-0111,Business,Inactive,2025-11-10T00:00:00+00:00,2025-11-10T00:00:00+00:00
+SYN-CUST-000213,Fictional Customer 0213,synthetic.customer.0213@example.invalid,+1-202-555-0112,Retail,At Risk,2025-11-11T00:00:00+00:00,2025-11-11T00:00:00+00:00
+SYN-CUST-000214,Fictional Customer 0214,synthetic.customer.0214@example.invalid,+1-202-555-0113,Retail,At Risk,2025-11-12T00:00:00+00:00,2025-11-12T00:00:00+00:00
+SYN-CUST-000215,Fictional Customer 0215,synthetic.customer.0215@example.invalid,+1-202-555-0114,Retail,Active,2025-11-13T00:00:00+00:00,2025-11-13T00:00:00+00:00
+SYN-CUST-000216,Fictional Customer 0216,synthetic.customer.0216@example.invalid,+1-202-555-0115,Retail,Active,2025-11-14T00:00:00+00:00,2025-11-14T00:00:00+00:00
+SYN-CUST-000217,Fictional Customer 0217,synthetic.customer.0217@example.invalid,+1-202-555-0116,Premium,Active,2025-11-15T00:00:00+00:00,2025-11-15T00:00:00+00:00
+SYN-CUST-000218,Fictional Customer 0218,synthetic.customer.0218@example.invalid,+1-202-555-0117,Retail,Active,2025-11-16T00:00:00+00:00,2025-11-16T00:00:00+00:00
+SYN-CUST-000219,Fictional Customer 0219,synthetic.customer.0219@example.invalid,+1-202-555-0118,Retail,Active,2025-11-17T00:00:00+00:00,2025-11-17T00:00:00+00:00
+SYN-CUST-000220,Fictional Customer 0220,synthetic.customer.0220@example.invalid,+1-202-555-0119,Retail,Inactive,2025-11-18T00:00:00+00:00,2025-11-18T00:00:00+00:00
+SYN-CUST-000221,Fictional Customer 0221,synthetic.customer.0221@example.invalid,+1-202-555-0120,Retail,Inactive,2025-11-19T00:00:00+00:00,2025-11-19T00:00:00+00:00
+SYN-CUST-000222,Fictional Customer 0222,synthetic.customer.0222@example.invalid,+1-202-555-0121,Retail,Active,2025-11-20T00:00:00+00:00,2025-11-20T00:00:00+00:00
+SYN-CUST-000223,Fictional Customer 0223,synthetic.customer.0223@example.invalid,+1-202-555-0122,Retail,Inactive,2025-11-21T00:00:00+00:00,2025-11-21T00:00:00+00:00
+SYN-CUST-000224,Fictional Customer 0224,synthetic.customer.0224@example.invalid,+1-202-555-0123,Retail,Inactive,2025-11-22T00:00:00+00:00,2025-11-22T00:00:00+00:00
+SYN-CUST-000225,Fictional Customer 0225,synthetic.customer.0225@example.invalid,+1-202-555-0124,Premium,Active,2025-11-23T00:00:00+00:00,2025-11-23T00:00:00+00:00
+SYN-CUST-000226,Fictional Customer 0226,synthetic.customer.0226@example.invalid,+1-202-555-0125,Retail,Active,2025-11-24T00:00:00+00:00,2025-11-24T00:00:00+00:00
+SYN-CUST-000227,Fictional Customer 0227,synthetic.customer.0227@example.invalid,+1-202-555-0126,Retail,Active,2025-11-25T00:00:00+00:00,2025-11-25T00:00:00+00:00
+SYN-CUST-000228,Fictional Customer 0228,synthetic.customer.0228@example.invalid,+1-202-555-0127,Premium,Active,2025-11-26T00:00:00+00:00,2025-11-26T00:00:00+00:00
+SYN-CUST-000229,Fictional Customer 0229,synthetic.customer.0229@example.invalid,+1-202-555-0128,Retail,Active,2025-11-27T00:00:00+00:00,2025-11-27T00:00:00+00:00
+SYN-CUST-000230,Fictional Customer 0230,synthetic.customer.0230@example.invalid,+1-202-555-0129,Retail,Active,2025-11-28T00:00:00+00:00,2025-11-28T00:00:00+00:00
+SYN-CUST-000231,Fictional Customer 0231,synthetic.customer.0231@example.invalid,+1-202-555-0130,Retail,Inactive,2025-11-29T00:00:00+00:00,2025-11-29T00:00:00+00:00
+SYN-CUST-000232,Fictional Customer 0232,synthetic.customer.0232@example.invalid,+1-202-555-0131,Retail,At Risk,2025-11-01T00:00:00+00:00,2025-11-01T00:00:00+00:00
+SYN-CUST-000233,Fictional Customer 0233,synthetic.customer.0233@example.invalid,+1-202-555-0132,Retail,Active,2025-11-02T00:00:00+00:00,2025-11-02T00:00:00+00:00
+SYN-CUST-000234,Fictional Customer 0234,synthetic.customer.0234@example.invalid,+1-202-555-0133,Retail,Inactive,2025-11-03T00:00:00+00:00,2025-11-03T00:00:00+00:00
+SYN-CUST-000235,Fictional Customer 0235,synthetic.customer.0235@example.invalid,+1-202-555-0134,Retail,Inactive,2025-11-04T00:00:00+00:00,2025-11-04T00:00:00+00:00
+SYN-CUST-000236,Fictional Customer 0236,synthetic.customer.0236@example.invalid,+1-202-555-0135,Business,Active,2025-11-05T00:00:00+00:00,2025-11-05T00:00:00+00:00
+SYN-CUST-000237,Fictional Customer 0237,synthetic.customer.0237@example.invalid,+1-202-555-0136,Business,Active,2025-11-06T00:00:00+00:00,2025-11-06T00:00:00+00:00
+SYN-CUST-000238,Fictional Customer 0238,synthetic.customer.0238@example.invalid,+1-202-555-0137,Retail,Active,2025-11-07T00:00:00+00:00,2025-11-07T00:00:00+00:00
+SYN-CUST-000239,Fictional Customer 0239,synthetic.customer.0239@example.invalid,+1-202-555-0138,Retail,Active,2025-11-08T00:00:00+00:00,2025-11-08T00:00:00+00:00
+SYN-CUST-000240,Fictional Customer 0240,synthetic.customer.0240@example.invalid,+1-202-555-0139,Retail,Active,2025-11-09T00:00:00+00:00,2025-11-09T00:00:00+00:00
+SYN-CUST-000241,Fictional Customer 0241,synthetic.customer.0241@example.invalid,+1-202-555-0140,Retail,Active,2025-11-10T00:00:00+00:00,2025-11-10T00:00:00+00:00
+SYN-CUST-000242,Fictional Customer 0242,synthetic.customer.0242@example.invalid,+1-202-555-0141,Business,At Risk,2025-11-11T00:00:00+00:00,2025-11-11T00:00:00+00:00
+SYN-CUST-000243,Fictional Customer 0243,synthetic.customer.0243@example.invalid,+1-202-555-0142,Retail,At Risk,2025-11-12T00:00:00+00:00,2025-11-12T00:00:00+00:00
+SYN-CUST-000244,Fictional Customer 0244,synthetic.customer.0244@example.invalid,+1-202-555-0143,Retail,Inactive,2025-11-13T00:00:00+00:00,2025-11-13T00:00:00+00:00
+SYN-CUST-000245,Fictional Customer 0245,synthetic.customer.0245@example.invalid,+1-202-555-0144,Retail,Active,2025-11-14T00:00:00+00:00,2025-11-14T00:00:00+00:00
+SYN-CUST-000246,Fictional Customer 0246,synthetic.customer.0246@example.invalid,+1-202-555-0145,Retail,Active,2025-11-15T00:00:00+00:00,2025-11-15T00:00:00+00:00
+SYN-CUST-000247,Fictional Customer 0247,synthetic.customer.0247@example.invalid,+1-202-555-0146,Business,Active,2025-11-16T00:00:00+00:00,2025-11-16T00:00:00+00:00
+SYN-CUST-000248,Fictional Customer 0248,synthetic.customer.0248@example.invalid,+1-202-555-0147,Retail,Active,2025-11-17T00:00:00+00:00,2025-11-17T00:00:00+00:00
+SYN-CUST-000249,Fictional Customer 0249,synthetic.customer.0249@example.invalid,+1-202-555-0148,Retail,Active,2025-11-18T00:00:00+00:00,2025-11-18T00:00:00+00:00
+SYN-CUST-000250,Fictional Customer 0250,synthetic.customer.0250@example.invalid,+1-202-555-0149,Retail,Active,2025-11-19T00:00:00+00:00,2025-11-19T00:00:00+00:00
+SYN-CUST-000251,Fictional Customer 0251,synthetic.customer.0251@example.invalid,+1-202-555-0150,Retail,Active,2025-11-20T00:00:00+00:00,2025-11-20T00:00:00+00:00
+SYN-CUST-000252,Fictional Customer 0252,synthetic.customer.0252@example.invalid,+1-202-555-0151,Retail,Inactive,2025-11-21T00:00:00+00:00,2025-11-21T00:00:00+00:00
+SYN-CUST-000253,Fictional Customer 0253,synthetic.customer.0253@example.invalid,+1-202-555-0152,Premium,Inactive,2025-11-22T00:00:00+00:00,2025-11-22T00:00:00+00:00
+SYN-CUST-000254,Fictional Customer 0254,synthetic.customer.0254@example.invalid,+1-202-555-0153,Retail,Inactive,2025-11-23T00:00:00+00:00,2025-11-23T00:00:00+00:00
+SYN-CUST-000255,Fictional Customer 0255,synthetic.customer.0255@example.invalid,+1-202-555-0154,Retail,Active,2025-11-24T00:00:00+00:00,2025-11-24T00:00:00+00:00
+SYN-CUST-000256,Fictional Customer 0256,synthetic.customer.0256@example.invalid,+1-202-555-0155,Retail,Active,2025-11-25T00:00:00+00:00,2025-11-25T00:00:00+00:00
+SYN-CUST-000257,Fictional Customer 0257,synthetic.customer.0257@example.invalid,+1-202-555-0156,Business,Active,2025-11-26T00:00:00+00:00,2025-11-26T00:00:00+00:00
+SYN-CUST-000258,Fictional Customer 0258,synthetic.customer.0258@example.invalid,+1-202-555-0157,Retail,Active,2025-11-27T00:00:00+00:00,2025-11-27T00:00:00+00:00
+SYN-CUST-000259,Fictional Customer 0259,synthetic.customer.0259@example.invalid,+1-202-555-0158,Retail,Active,2025-11-28T00:00:00+00:00,2025-11-28T00:00:00+00:00
+SYN-CUST-000260,Fictional Customer 0260,synthetic.customer.0260@example.invalid,+1-202-555-0159,Retail,Active,2025-11-29T00:00:00+00:00,2025-11-29T00:00:00+00:00
+SYN-CUST-000261,Fictional Customer 0261,synthetic.customer.0261@example.invalid,+1-202-555-0160,Retail,At Risk,2025-11-01T00:00:00+00:00,2025-11-01T00:00:00+00:00
+SYN-CUST-000262,Fictional Customer 0262,synthetic.customer.0262@example.invalid,+1-202-555-0161,Retail,At Risk,2025-11-02T00:00:00+00:00,2025-11-02T00:00:00+00:00
+SYN-CUST-000263,Fictional Customer 0263,synthetic.customer.0263@example.invalid,+1-202-555-0162,Retail,Active,2025-11-03T00:00:00+00:00,2025-11-03T00:00:00+00:00
+SYN-CUST-000264,Fictional Customer 0264,synthetic.customer.0264@example.invalid,+1-202-555-0163,Retail,Inactive,2025-11-04T00:00:00+00:00,2025-11-04T00:00:00+00:00
+SYN-CUST-000265,Fictional Customer 0265,synthetic.customer.0265@example.invalid,+1-202-555-0164,Retail,Active,2025-11-05T00:00:00+00:00,2025-11-05T00:00:00+00:00
+SYN-CUST-000266,Fictional Customer 0266,synthetic.customer.0266@example.invalid,+1-202-555-0165,Premium,Active,2025-11-06T00:00:00+00:00,2025-11-06T00:00:00+00:00
+SYN-CUST-000267,Fictional Customer 0267,synthetic.customer.0267@example.invalid,+1-202-555-0166,Premium,Inactive,2025-11-07T00:00:00+00:00,2025-11-07T00:00:00+00:00
+SYN-CUST-000268,Fictional Customer 0268,synthetic.customer.0268@example.invalid,+1-202-555-0167,Retail,Active,2025-11-08T00:00:00+00:00,2025-11-08T00:00:00+00:00
+SYN-CUST-000269,Fictional Customer 0269,synthetic.customer.0269@example.invalid,+1-202-555-0168,Premium,At Risk,2025-11-09T00:00:00+00:00,2025-11-09T00:00:00+00:00
+SYN-CUST-000270,Fictional Customer 0270,synthetic.customer.0270@example.invalid,+1-202-555-0169,Retail,At Risk,2025-11-10T00:00:00+00:00,2025-11-10T00:00:00+00:00
+SYN-CUST-000271,Fictional Customer 0271,synthetic.customer.0271@example.invalid,+1-202-555-0170,Retail,Active,2025-11-11T00:00:00+00:00,2025-11-11T00:00:00+00:00
+SYN-CUST-000272,Fictional Customer 0272,synthetic.customer.0272@example.invalid,+1-202-555-0171,Business,Active,2025-11-12T00:00:00+00:00,2025-11-12T00:00:00+00:00
+SYN-CUST-000273,Fictional Customer 0273,synthetic.customer.0273@example.invalid,+1-202-555-0172,Retail,Active,2025-11-13T00:00:00+00:00,2025-11-13T00:00:00+00:00
+SYN-CUST-000274,Fictional Customer 0274,synthetic.customer.0274@example.invalid,+1-202-555-0173,Premium,Active,2025-11-14T00:00:00+00:00,2025-11-14T00:00:00+00:00
+SYN-CUST-000275,Fictional Customer 0275,synthetic.customer.0275@example.invalid,+1-202-555-0174,Retail,Active,2025-11-15T00:00:00+00:00,2025-11-15T00:00:00+00:00
+SYN-CUST-000276,Fictional Customer 0276,synthetic.customer.0276@example.invalid,+1-202-555-0175,Retail,Active,2025-11-16T00:00:00+00:00,2025-11-16T00:00:00+00:00
+SYN-CUST-000277,Fictional Customer 0277,synthetic.customer.0277@example.invalid,+1-202-555-0176,Retail,Inactive,2025-11-17T00:00:00+00:00,2025-11-17T00:00:00+00:00
+SYN-CUST-000278,Fictional Customer 0278,synthetic.customer.0278@example.invalid,+1-202-555-0177,Retail,Active,2025-11-18T00:00:00+00:00,2025-11-18T00:00:00+00:00
+SYN-CUST-000279,Fictional Customer 0279,synthetic.customer.0279@example.invalid,+1-202-555-0178,Premium,Inactive,2025-11-19T00:00:00+00:00,2025-11-19T00:00:00+00:00
+SYN-CUST-000280,Fictional Customer 0280,synthetic.customer.0280@example.invalid,+1-202-555-0179,Retail,At Risk,2025-11-20T00:00:00+00:00,2025-11-20T00:00:00+00:00
+SYN-CUST-000281,Fictional Customer 0281,synthetic.customer.0281@example.invalid,+1-202-555-0180,Business,Inactive,2025-11-21T00:00:00+00:00,2025-11-21T00:00:00+00:00
+SYN-CUST-000282,Fictional Customer 0282,synthetic.customer.0282@example.invalid,+1-202-555-0181,Business,Active,2025-11-22T00:00:00+00:00,2025-11-22T00:00:00+00:00
+SYN-CUST-000283,Fictional Customer 0283,synthetic.customer.0283@example.invalid,+1-202-555-0182,Business,Inactive,2025-11-23T00:00:00+00:00,2025-11-23T00:00:00+00:00
+SYN-CUST-000284,Fictional Customer 0284,synthetic.customer.0284@example.invalid,+1-202-555-0183,Retail,Inactive,2025-11-24T00:00:00+00:00,2025-11-24T00:00:00+00:00
+SYN-CUST-000285,Fictional Customer 0285,synthetic.customer.0285@example.invalid,+1-202-555-0184,Retail,Active,2025-11-25T00:00:00+00:00,2025-11-25T00:00:00+00:00
+SYN-CUST-000286,Fictional Customer 0286,synthetic.customer.0286@example.invalid,+1-202-555-0185,Retail,Inactive,2025-11-26T00:00:00+00:00,2025-11-26T00:00:00+00:00
+SYN-CUST-000287,Fictional Customer 0287,synthetic.customer.0287@example.invalid,+1-202-555-0186,Business,Active,2025-11-27T00:00:00+00:00,2025-11-27T00:00:00+00:00
+SYN-CUST-000288,Fictional Customer 0288,synthetic.customer.0288@example.invalid,+1-202-555-0187,Retail,At Risk,2025-11-28T00:00:00+00:00,2025-11-28T00:00:00+00:00
+SYN-CUST-000289,Fictional Customer 0289,synthetic.customer.0289@example.invalid,+1-202-555-0188,Premium,Active,2025-11-29T00:00:00+00:00,2025-11-29T00:00:00+00:00
+SYN-CUST-000290,Fictional Customer 0290,synthetic.customer.0290@example.invalid,+1-202-555-0189,Premium,Active,2025-11-01T00:00:00+00:00,2025-11-01T00:00:00+00:00
+SYN-CUST-000291,Fictional Customer 0291,synthetic.customer.0291@example.invalid,+1-202-555-0190,Business,Active,2025-11-02T00:00:00+00:00,2025-11-02T00:00:00+00:00
+SYN-CUST-000292,Fictional Customer 0292,synthetic.customer.0292@example.invalid,+1-202-555-0191,Retail,At Risk,2025-11-03T00:00:00+00:00,2025-11-03T00:00:00+00:00
+SYN-CUST-000293,Fictional Customer 0293,synthetic.customer.0293@example.invalid,+1-202-555-0192,Retail,Active,2025-11-04T00:00:00+00:00,2025-11-04T00:00:00+00:00
+SYN-CUST-000294,Fictional Customer 0294,synthetic.customer.0294@example.invalid,+1-202-555-0193,Retail,Active,2025-11-05T00:00:00+00:00,2025-11-05T00:00:00+00:00
+SYN-CUST-000295,Fictional Customer 0295,synthetic.customer.0295@example.invalid,+1-202-555-0194,Retail,Inactive,2025-11-06T00:00:00+00:00,2025-11-06T00:00:00+00:00
+SYN-CUST-000296,Fictional Customer 0296,synthetic.customer.0296@example.invalid,+1-202-555-0195,Premium,Inactive,2025-11-07T00:00:00+00:00,2025-11-07T00:00:00+00:00
+SYN-CUST-000297,Fictional Customer 0297,synthetic.customer.0297@example.invalid,+1-202-555-0196,Premium,Active,2025-11-08T00:00:00+00:00,2025-11-08T00:00:00+00:00
+SYN-CUST-000298,Fictional Customer 0298,synthetic.customer.0298@example.invalid,+1-202-555-0197,Retail,Active,2025-11-09T00:00:00+00:00,2025-11-09T00:00:00+00:00
+SYN-CUST-000299,Fictional Customer 0299,synthetic.customer.0299@example.invalid,+1-202-555-0198,Retail,Active,2025-11-10T00:00:00+00:00,2025-11-10T00:00:00+00:00
+SYN-CUST-000300,Fictional Customer 0300,synthetic.customer.0300@example.invalid,+1-202-555-0199,Retail,Active,2025-11-11T00:00:00+00:00,2025-11-11T00:00:00+00:00
+SYN-CUST-000301,Fictional Customer 0301,synthetic.customer.0301@example.invalid,+1-202-555-0100,Retail,Active,2025-11-12T00:00:00+00:00,2025-11-12T00:00:00+00:00
+SYN-CUST-000302,Fictional Customer 0302,synthetic.customer.0302@example.invalid,+1-202-555-0101,Retail,Active,2025-11-13T00:00:00+00:00,2025-11-13T00:00:00+00:00
+SYN-CUST-000303,Fictional Customer 0303,synthetic.customer.0303@example.invalid,+1-202-555-0102,Retail,Active,2025-11-14T00:00:00+00:00,2025-11-14T00:00:00+00:00
+SYN-CUST-000304,Fictional Customer 0304,synthetic.customer.0304@example.invalid,+1-202-555-0103,Business,Inactive,2025-11-15T00:00:00+00:00,2025-11-15T00:00:00+00:00
+SYN-CUST-000305,Fictional Customer 0305,synthetic.customer.0305@example.invalid,+1-202-555-0104,Retail,Active,2025-11-16T00:00:00+00:00,2025-11-16T00:00:00+00:00
+SYN-CUST-000306,Fictional Customer 0306,synthetic.customer.0306@example.invalid,+1-202-555-0105,Retail,Active,2025-11-17T00:00:00+00:00,2025-11-17T00:00:00+00:00
+SYN-CUST-000307,Fictional Customer 0307,synthetic.customer.0307@example.invalid,+1-202-555-0106,Premium,Active,2025-11-18T00:00:00+00:00,2025-11-18T00:00:00+00:00
+SYN-CUST-000308,Fictional Customer 0308,synthetic.customer.0308@example.invalid,+1-202-555-0107,Retail,Active,2025-11-19T00:00:00+00:00,2025-11-19T00:00:00+00:00
+SYN-CUST-000309,Fictional Customer 0309,synthetic.customer.0309@example.invalid,+1-202-555-0108,Retail,Active,2025-11-20T00:00:00+00:00,2025-11-20T00:00:00+00:00
+SYN-CUST-000310,Fictional Customer 0310,synthetic.customer.0310@example.invalid,+1-202-555-0109,Retail,Active,2025-11-21T00:00:00+00:00,2025-11-21T00:00:00+00:00
+SYN-CUST-000311,Fictional Customer 0311,synthetic.customer.0311@example.invalid,+1-202-555-0110,Business,Inactive,2025-11-22T00:00:00+00:00,2025-11-22T00:00:00+00:00
+SYN-CUST-000312,Fictional Customer 0312,synthetic.customer.0312@example.invalid,+1-202-555-0111,Retail,Active,2025-11-23T00:00:00+00:00,2025-11-23T00:00:00+00:00
+SYN-CUST-000313,Fictional Customer 0313,synthetic.customer.0313@example.invalid,+1-202-555-0112,Retail,Active,2025-11-24T00:00:00+00:00,2025-11-24T00:00:00+00:00
+SYN-CUST-000314,Fictional Customer 0314,synthetic.customer.0314@example.invalid,+1-202-555-0113,Premium,Active,2025-11-25T00:00:00+00:00,2025-11-25T00:00:00+00:00
+SYN-CUST-000315,Fictional Customer 0315,synthetic.customer.0315@example.invalid,+1-202-555-0114,Retail,Inactive,2025-11-26T00:00:00+00:00,2025-11-26T00:00:00+00:00
+SYN-CUST-000316,Fictional Customer 0316,synthetic.customer.0316@example.invalid,+1-202-555-0115,Premium,Active,2025-11-27T00:00:00+00:00,2025-11-27T00:00:00+00:00
+SYN-CUST-000317,Fictional Customer 0317,synthetic.customer.0317@example.invalid,+1-202-555-0116,Retail,Active,2025-11-28T00:00:00+00:00,2025-11-28T00:00:00+00:00
+SYN-CUST-000318,Fictional Customer 0318,synthetic.customer.0318@example.invalid,+1-202-555-0117,Retail,At Risk,2025-11-29T00:00:00+00:00,2025-11-29T00:00:00+00:00
+SYN-CUST-000319,Fictional Customer 0319,synthetic.customer.0319@example.invalid,+1-202-555-0118,Business,Active,2025-11-01T00:00:00+00:00,2025-11-01T00:00:00+00:00
+SYN-CUST-000320,Fictional Customer 0320,synthetic.customer.0320@example.invalid,+1-202-555-0119,Retail,Active,2025-11-02T00:00:00+00:00,2025-11-02T00:00:00+00:00
+SYN-CUST-000321,Fictional Customer 0321,synthetic.customer.0321@example.invalid,+1-202-555-0120,Retail,Active,2025-11-03T00:00:00+00:00,2025-11-03T00:00:00+00:00
+SYN-CUST-000322,Fictional Customer 0322,synthetic.customer.0322@example.invalid,+1-202-555-0121,Retail,Active,2025-11-04T00:00:00+00:00,2025-11-04T00:00:00+00:00
+SYN-CUST-000323,Fictional Customer 0323,synthetic.customer.0323@example.invalid,+1-202-555-0122,Premium,Active,2025-11-05T00:00:00+00:00,2025-11-05T00:00:00+00:00
+SYN-CUST-000324,Fictional Customer 0324,synthetic.customer.0324@example.invalid,+1-202-555-0123,Retail,Active,2025-11-06T00:00:00+00:00,2025-11-06T00:00:00+00:00
+SYN-CUST-000325,Fictional Customer 0325,synthetic.customer.0325@example.invalid,+1-202-555-0124,Business,At Risk,2025-11-07T00:00:00+00:00,2025-11-07T00:00:00+00:00
+SYN-CUST-000326,Fictional Customer 0326,synthetic.customer.0326@example.invalid,+1-202-555-0125,Retail,At Risk,2025-11-08T00:00:00+00:00,2025-11-08T00:00:00+00:00
+SYN-CUST-000327,Fictional Customer 0327,synthetic.customer.0327@example.invalid,+1-202-555-0126,Retail,Active,2025-11-09T00:00:00+00:00,2025-11-09T00:00:00+00:00
+SYN-CUST-000328,Fictional Customer 0328,synthetic.customer.0328@example.invalid,+1-202-555-0127,Retail,Inactive,2025-11-10T00:00:00+00:00,2025-11-10T00:00:00+00:00
+SYN-CUST-000329,Fictional Customer 0329,synthetic.customer.0329@example.invalid,+1-202-555-0128,Premium,Active,2025-11-11T00:00:00+00:00,2025-11-11T00:00:00+00:00
+SYN-CUST-000330,Fictional Customer 0330,synthetic.customer.0330@example.invalid,+1-202-555-0129,Retail,Active,2025-11-12T00:00:00+00:00,2025-11-12T00:00:00+00:00
+SYN-CUST-000331,Fictional Customer 0331,synthetic.customer.0331@example.invalid,+1-202-555-0130,Retail,Active,2025-11-13T00:00:00+00:00,2025-11-13T00:00:00+00:00
+SYN-CUST-000332,Fictional Customer 0332,synthetic.customer.0332@example.invalid,+1-202-555-0131,Retail,At Risk,2025-11-14T00:00:00+00:00,2025-11-14T00:00:00+00:00
+SYN-CUST-000333,Fictional Customer 0333,synthetic.customer.0333@example.invalid,+1-202-555-0132,Business,Inactive,2025-11-15T00:00:00+00:00,2025-11-15T00:00:00+00:00
+SYN-CUST-000334,Fictional Customer 0334,synthetic.customer.0334@example.invalid,+1-202-555-0133,Retail,Active,2025-11-16T00:00:00+00:00,2025-11-16T00:00:00+00:00
+SYN-CUST-000335,Fictional Customer 0335,synthetic.customer.0335@example.invalid,+1-202-555-0134,Premium,Active,2025-11-17T00:00:00+00:00,2025-11-17T00:00:00+00:00
+SYN-CUST-000336,Fictional Customer 0336,synthetic.customer.0336@example.invalid,+1-202-555-0135,Retail,Inactive,2025-11-18T00:00:00+00:00,2025-11-18T00:00:00+00:00
+SYN-CUST-000337,Fictional Customer 0337,synthetic.customer.0337@example.invalid,+1-202-555-0136,Premium,Active,2025-11-19T00:00:00+00:00,2025-11-19T00:00:00+00:00
+SYN-CUST-000338,Fictional Customer 0338,synthetic.customer.0338@example.invalid,+1-202-555-0137,Retail,Active,2025-11-20T00:00:00+00:00,2025-11-20T00:00:00+00:00
+SYN-CUST-000339,Fictional Customer 0339,synthetic.customer.0339@example.invalid,+1-202-555-0138,Business,Active,2025-11-21T00:00:00+00:00,2025-11-21T00:00:00+00:00
+SYN-CUST-000340,Fictional Customer 0340,synthetic.customer.0340@example.invalid,+1-202-555-0139,Retail,Inactive,2025-11-22T00:00:00+00:00,2025-11-22T00:00:00+00:00
+SYN-CUST-000341,Fictional Customer 0341,synthetic.customer.0341@example.invalid,+1-202-555-0140,Business,Active,2025-11-23T00:00:00+00:00,2025-11-23T00:00:00+00:00
+SYN-CUST-000342,Fictional Customer 0342,synthetic.customer.0342@example.invalid,+1-202-555-0141,Business,At Risk,2025-11-24T00:00:00+00:00,2025-11-24T00:00:00+00:00
+SYN-CUST-000343,Fictional Customer 0343,synthetic.customer.0343@example.invalid,+1-202-555-0142,Retail,At Risk,2025-11-25T00:00:00+00:00,2025-11-25T00:00:00+00:00
+SYN-CUST-000344,Fictional Customer 0344,synthetic.customer.0344@example.invalid,+1-202-555-0143,Retail,Active,2025-11-26T00:00:00+00:00,2025-11-26T00:00:00+00:00
+SYN-CUST-000345,Fictional Customer 0345,synthetic.customer.0345@example.invalid,+1-202-555-0144,Retail,Inactive,2025-11-27T00:00:00+00:00,2025-11-27T00:00:00+00:00
+SYN-CUST-000346,Fictional Customer 0346,synthetic.customer.0346@example.invalid,+1-202-555-0145,Retail,Active,2025-11-28T00:00:00+00:00,2025-11-28T00:00:00+00:00
+SYN-CUST-000347,Fictional Customer 0347,synthetic.customer.0347@example.invalid,+1-202-555-0146,Business,Active,2025-11-29T00:00:00+00:00,2025-11-29T00:00:00+00:00
+SYN-CUST-000348,Fictional Customer 0348,synthetic.customer.0348@example.invalid,+1-202-555-0147,Retail,At Risk,2025-11-01T00:00:00+00:00,2025-11-01T00:00:00+00:00
+SYN-CUST-000349,Fictional Customer 0349,synthetic.customer.0349@example.invalid,+1-202-555-0148,Retail,Inactive,2025-11-02T00:00:00+00:00,2025-11-02T00:00:00+00:00
+SYN-CUST-000350,Fictional Customer 0350,synthetic.customer.0350@example.invalid,+1-202-555-0149,Retail,Active,2025-11-03T00:00:00+00:00,2025-11-03T00:00:00+00:00
+SYN-CUST-000351,Fictional Customer 0351,synthetic.customer.0351@example.invalid,+1-202-555-0150,Retail,Inactive,2025-11-04T00:00:00+00:00,2025-11-04T00:00:00+00:00
+SYN-CUST-000352,Fictional Customer 0352,synthetic.customer.0352@example.invalid,+1-202-555-0151,Retail,Active,2025-11-05T00:00:00+00:00,2025-11-05T00:00:00+00:00
+SYN-CUST-000353,Fictional Customer 0353,synthetic.customer.0353@example.invalid,+1-202-555-0152,Retail,Inactive,2025-11-06T00:00:00+00:00,2025-11-06T00:00:00+00:00
+SYN-CUST-000354,Fictional Customer 0354,synthetic.customer.0354@example.invalid,+1-202-555-0153,Retail,Active,2025-11-07T00:00:00+00:00,2025-11-07T00:00:00+00:00
+SYN-CUST-000355,Fictional Customer 0355,synthetic.customer.0355@example.invalid,+1-202-555-0154,Retail,Active,2025-11-08T00:00:00+00:00,2025-11-08T00:00:00+00:00
+SYN-CUST-000356,Fictional Customer 0356,synthetic.customer.0356@example.invalid,+1-202-555-0155,Premium,Active,2025-11-09T00:00:00+00:00,2025-11-09T00:00:00+00:00
+SYN-CUST-000357,Fictional Customer 0357,synthetic.customer.0357@example.invalid,+1-202-555-0156,Retail,Active,2025-11-10T00:00:00+00:00,2025-11-10T00:00:00+00:00
+SYN-CUST-000358,Fictional Customer 0358,synthetic.customer.0358@example.invalid,+1-202-555-0157,Retail,Active,2025-11-11T00:00:00+00:00,2025-11-11T00:00:00+00:00
+SYN-CUST-000359,Fictional Customer 0359,synthetic.customer.0359@example.invalid,+1-202-555-0158,Retail,Active,2025-11-12T00:00:00+00:00,2025-11-12T00:00:00+00:00
+SYN-CUST-000360,Fictional Customer 0360,synthetic.customer.0360@example.invalid,+1-202-555-0159,Retail,Active,2025-11-13T00:00:00+00:00,2025-11-13T00:00:00+00:00
+SYN-CUST-000361,Fictional Customer 0361,synthetic.customer.0361@example.invalid,+1-202-555-0160,Premium,Active,2025-11-14T00:00:00+00:00,2025-11-14T00:00:00+00:00
+SYN-CUST-000362,Fictional Customer 0362,synthetic.customer.0362@example.invalid,+1-202-555-0161,Business,Inactive,2025-11-15T00:00:00+00:00,2025-11-15T00:00:00+00:00
+SYN-CUST-000363,Fictional Customer 0363,synthetic.customer.0363@example.invalid,+1-202-555-0162,Retail,Active,2025-11-16T00:00:00+00:00,2025-11-16T00:00:00+00:00
+SYN-CUST-000364,Fictional Customer 0364,synthetic.customer.0364@example.invalid,+1-202-555-0163,Retail,Active,2025-11-17T00:00:00+00:00,2025-11-17T00:00:00+00:00
+SYN-CUST-000365,Fictional Customer 0365,synthetic.customer.0365@example.invalid,+1-202-555-0164,Retail,Active,2025-11-18T00:00:00+00:00,2025-11-18T00:00:00+00:00
+SYN-CUST-000366,Fictional Customer 0366,synthetic.customer.0366@example.invalid,+1-202-555-0165,Retail,Active,2025-11-19T00:00:00+00:00,2025-11-19T00:00:00+00:00
+SYN-CUST-000367,Fictional Customer 0367,synthetic.customer.0367@example.invalid,+1-202-555-0166,Premium,Active,2025-11-20T00:00:00+00:00,2025-11-20T00:00:00+00:00
+SYN-CUST-000368,Fictional Customer 0368,synthetic.customer.0368@example.invalid,+1-202-555-0167,Retail,Active,2025-11-21T00:00:00+00:00,2025-11-21T00:00:00+00:00
+SYN-CUST-000369,Fictional Customer 0369,synthetic.customer.0369@example.invalid,+1-202-555-0168,Retail,Active,2025-11-22T00:00:00+00:00,2025-11-22T00:00:00+00:00
+SYN-CUST-000370,Fictional Customer 0370,synthetic.customer.0370@example.invalid,+1-202-555-0169,Retail,Active,2025-11-23T00:00:00+00:00,2025-11-23T00:00:00+00:00
+SYN-CUST-000371,Fictional Customer 0371,synthetic.customer.0371@example.invalid,+1-202-555-0170,Retail,Active,2025-11-24T00:00:00+00:00,2025-11-24T00:00:00+00:00
+SYN-CUST-000372,Fictional Customer 0372,synthetic.customer.0372@example.invalid,+1-202-555-0171,Retail,Inactive,2025-11-25T00:00:00+00:00,2025-11-25T00:00:00+00:00
+SYN-CUST-000373,Fictional Customer 0373,synthetic.customer.0373@example.invalid,+1-202-555-0172,Retail,Active,2025-11-26T00:00:00+00:00,2025-11-26T00:00:00+00:00
+SYN-CUST-000374,Fictional Customer 0374,synthetic.customer.0374@example.invalid,+1-202-555-0173,Retail,Inactive,2025-11-27T00:00:00+00:00,2025-11-27T00:00:00+00:00
+SYN-CUST-000375,Fictional Customer 0375,synthetic.customer.0375@example.invalid,+1-202-555-0174,Retail,Active,2025-11-28T00:00:00+00:00,2025-11-28T00:00:00+00:00
+SYN-CUST-000376,Fictional Customer 0376,synthetic.customer.0376@example.invalid,+1-202-555-0175,Retail,Active,2025-11-29T00:00:00+00:00,2025-11-29T00:00:00+00:00
+SYN-CUST-000377,Fictional Customer 0377,synthetic.customer.0377@example.invalid,+1-202-555-0176,Retail,Active,2025-11-01T00:00:00+00:00,2025-11-01T00:00:00+00:00
+SYN-CUST-000378,Fictional Customer 0378,synthetic.customer.0378@example.invalid,+1-202-555-0177,Retail,Inactive,2025-11-02T00:00:00+00:00,2025-11-02T00:00:00+00:00
+SYN-CUST-000379,Fictional Customer 0379,synthetic.customer.0379@example.invalid,+1-202-555-0178,Retail,Active,2025-11-03T00:00:00+00:00,2025-11-03T00:00:00+00:00
+SYN-CUST-000380,Fictional Customer 0380,synthetic.customer.0380@example.invalid,+1-202-555-0179,Premium,Active,2025-11-04T00:00:00+00:00,2025-11-04T00:00:00+00:00
+SYN-CUST-000381,Fictional Customer 0381,synthetic.customer.0381@example.invalid,+1-202-555-0180,Business,Active,2025-11-05T00:00:00+00:00,2025-11-05T00:00:00+00:00
+SYN-CUST-000382,Fictional Customer 0382,synthetic.customer.0382@example.invalid,+1-202-555-0181,Business,Inactive,2025-11-06T00:00:00+00:00,2025-11-06T00:00:00+00:00
+SYN-CUST-000383,Fictional Customer 0383,synthetic.customer.0383@example.invalid,+1-202-555-0182,Retail,Active,2025-11-07T00:00:00+00:00,2025-11-07T00:00:00+00:00
+SYN-CUST-000384,Fictional Customer 0384,synthetic.customer.0384@example.invalid,+1-202-555-0183,Business,Active,2025-11-08T00:00:00+00:00,2025-11-08T00:00:00+00:00
+SYN-CUST-000385,Fictional Customer 0385,synthetic.customer.0385@example.invalid,+1-202-555-0184,Retail,Active,2025-11-09T00:00:00+00:00,2025-11-09T00:00:00+00:00
+SYN-CUST-000386,Fictional Customer 0386,synthetic.customer.0386@example.invalid,+1-202-555-0185,Business,At Risk,2025-11-10T00:00:00+00:00,2025-11-10T00:00:00+00:00
+SYN-CUST-000387,Fictional Customer 0387,synthetic.customer.0387@example.invalid,+1-202-555-0186,Retail,Active,2025-11-11T00:00:00+00:00,2025-11-11T00:00:00+00:00
+SYN-CUST-000388,Fictional Customer 0388,synthetic.customer.0388@example.invalid,+1-202-555-0187,Business,Active,2025-11-12T00:00:00+00:00,2025-11-12T00:00:00+00:00
+SYN-CUST-000389,Fictional Customer 0389,synthetic.customer.0389@example.invalid,+1-202-555-0188,Premium,Active,2025-11-13T00:00:00+00:00,2025-11-13T00:00:00+00:00
+SYN-CUST-000390,Fictional Customer 0390,synthetic.customer.0390@example.invalid,+1-202-555-0189,Retail,Active,2025-11-14T00:00:00+00:00,2025-11-14T00:00:00+00:00
+SYN-CUST-000391,Fictional Customer 0391,synthetic.customer.0391@example.invalid,+1-202-555-0190,Business,Active,2025-11-15T00:00:00+00:00,2025-11-15T00:00:00+00:00
+SYN-CUST-000392,Fictional Customer 0392,synthetic.customer.0392@example.invalid,+1-202-555-0191,Retail,At Risk,2025-11-16T00:00:00+00:00,2025-11-16T00:00:00+00:00
+SYN-CUST-000393,Fictional Customer 0393,synthetic.customer.0393@example.invalid,+1-202-555-0192,Business,Active,2025-11-17T00:00:00+00:00,2025-11-17T00:00:00+00:00
+SYN-CUST-000394,Fictional Customer 0394,synthetic.customer.0394@example.invalid,+1-202-555-0193,Retail,Active,2025-11-18T00:00:00+00:00,2025-11-18T00:00:00+00:00
+SYN-CUST-000395,Fictional Customer 0395,synthetic.customer.0395@example.invalid,+1-202-555-0194,Retail,Inactive,2025-11-19T00:00:00+00:00,2025-11-19T00:00:00+00:00
+SYN-CUST-000396,Fictional Customer 0396,synthetic.customer.0396@example.invalid,+1-202-555-0195,Premium,Inactive,2025-11-20T00:00:00+00:00,2025-11-20T00:00:00+00:00
+SYN-CUST-000397,Fictional Customer 0397,synthetic.customer.0397@example.invalid,+1-202-555-0196,Premium,Active,2025-11-21T00:00:00+00:00,2025-11-21T00:00:00+00:00
+SYN-CUST-000398,Fictional Customer 0398,synthetic.customer.0398@example.invalid,+1-202-555-0197,Retail,Active,2025-11-22T00:00:00+00:00,2025-11-22T00:00:00+00:00
+SYN-CUST-000399,Fictional Customer 0399,synthetic.customer.0399@example.invalid,+1-202-555-0198,Retail,At Risk,2025-11-23T00:00:00+00:00,2025-11-23T00:00:00+00:00
+SYN-CUST-000400,Fictional Customer 0400,synthetic.customer.0400@example.invalid,+1-202-555-0199,Retail,Inactive,2025-11-24T00:00:00+00:00,2025-11-24T00:00:00+00:00
+SYN-CUST-000401,Fictional Customer 0401,synthetic.customer.0401@example.invalid,+1-202-555-0100,Premium,Active,2025-11-25T00:00:00+00:00,2025-11-25T00:00:00+00:00
+SYN-CUST-000402,Fictional Customer 0402,synthetic.customer.0402@example.invalid,+1-202-555-0101,Retail,Active,2025-11-26T00:00:00+00:00,2025-11-26T00:00:00+00:00
+SYN-CUST-000403,Fictional Customer 0403,synthetic.customer.0403@example.invalid,+1-202-555-0102,Business,Active,2025-11-27T00:00:00+00:00,2025-11-27T00:00:00+00:00
+SYN-CUST-000404,Fictional Customer 0404,synthetic.customer.0404@example.invalid,+1-202-555-0103,Retail,Active,2025-11-28T00:00:00+00:00,2025-11-28T00:00:00+00:00
+SYN-CUST-000405,Fictional Customer 0405,synthetic.customer.0405@example.invalid,+1-202-555-0104,Retail,Active,2025-11-29T00:00:00+00:00,2025-11-29T00:00:00+00:00
+SYN-CUST-000406,Fictional Customer 0406,synthetic.customer.0406@example.invalid,+1-202-555-0105,Retail,Active,2025-11-01T00:00:00+00:00,2025-11-01T00:00:00+00:00
+SYN-CUST-000407,Fictional Customer 0407,synthetic.customer.0407@example.invalid,+1-202-555-0106,Premium,Active,2025-11-02T00:00:00+00:00,2025-11-02T00:00:00+00:00
+SYN-CUST-000408,Fictional Customer 0408,synthetic.customer.0408@example.invalid,+1-202-555-0107,Retail,Active,2025-11-03T00:00:00+00:00,2025-11-03T00:00:00+00:00
+SYN-CUST-000409,Fictional Customer 0409,synthetic.customer.0409@example.invalid,+1-202-555-0108,Retail,Active,2025-11-04T00:00:00+00:00,2025-11-04T00:00:00+00:00
+SYN-CUST-000410,Fictional Customer 0410,synthetic.customer.0410@example.invalid,+1-202-555-0109,Retail,Active,2025-11-05T00:00:00+00:00,2025-11-05T00:00:00+00:00
+SYN-CUST-000411,Fictional Customer 0411,synthetic.customer.0411@example.invalid,+1-202-555-0110,Retail,Active,2025-11-06T00:00:00+00:00,2025-11-06T00:00:00+00:00
+SYN-CUST-000412,Fictional Customer 0412,synthetic.customer.0412@example.invalid,+1-202-555-0111,Business,Active,2025-11-07T00:00:00+00:00,2025-11-07T00:00:00+00:00
+SYN-CUST-000413,Fictional Customer 0413,synthetic.customer.0413@example.invalid,+1-202-555-0112,Retail,Inactive,2025-11-08T00:00:00+00:00,2025-11-08T00:00:00+00:00
+SYN-CUST-000414,Fictional Customer 0414,synthetic.customer.0414@example.invalid,+1-202-555-0113,Premium,Inactive,2025-11-09T00:00:00+00:00,2025-11-09T00:00:00+00:00
+SYN-CUST-000415,Fictional Customer 0415,synthetic.customer.0415@example.invalid,+1-202-555-0114,Retail,Inactive,2025-11-10T00:00:00+00:00,2025-11-10T00:00:00+00:00
+SYN-CUST-000416,Fictional Customer 0416,synthetic.customer.0416@example.invalid,+1-202-555-0115,Retail,Active,2025-11-11T00:00:00+00:00,2025-11-11T00:00:00+00:00
+SYN-CUST-000417,Fictional Customer 0417,synthetic.customer.0417@example.invalid,+1-202-555-0116,Retail,Active,2025-11-12T00:00:00+00:00,2025-11-12T00:00:00+00:00
+SYN-CUST-000418,Fictional Customer 0418,synthetic.customer.0418@example.invalid,+1-202-555-0117,Retail,Active,2025-11-13T00:00:00+00:00,2025-11-13T00:00:00+00:00
+SYN-CUST-000419,Fictional Customer 0419,synthetic.customer.0419@example.invalid,+1-202-555-0118,Retail,Inactive,2025-11-14T00:00:00+00:00,2025-11-14T00:00:00+00:00
+SYN-CUST-000420,Fictional Customer 0420,synthetic.customer.0420@example.invalid,+1-202-555-0119,Retail,Active,2025-11-15T00:00:00+00:00,2025-11-15T00:00:00+00:00
+SYN-CUST-000421,Fictional Customer 0421,synthetic.customer.0421@example.invalid,+1-202-555-0120,Retail,At Risk,2025-11-16T00:00:00+00:00,2025-11-16T00:00:00+00:00
+SYN-CUST-000422,Fictional Customer 0422,synthetic.customer.0422@example.invalid,+1-202-555-0121,Retail,Active,2025-11-17T00:00:00+00:00,2025-11-17T00:00:00+00:00
+SYN-CUST-000423,Fictional Customer 0423,synthetic.customer.0423@example.invalid,+1-202-555-0122,Retail,Active,2025-11-18T00:00:00+00:00,2025-11-18T00:00:00+00:00
+SYN-CUST-000424,Fictional Customer 0424,synthetic.customer.0424@example.invalid,+1-202-555-0123,Premium,Active,2025-11-19T00:00:00+00:00,2025-11-19T00:00:00+00:00
+SYN-CUST-000425,Fictional Customer 0425,synthetic.customer.0425@example.invalid,+1-202-555-0124,Retail,Active,2025-11-20T00:00:00+00:00,2025-11-20T00:00:00+00:00
+SYN-CUST-000426,Fictional Customer 0426,synthetic.customer.0426@example.invalid,+1-202-555-0125,Retail,Active,2025-11-21T00:00:00+00:00,2025-11-21T00:00:00+00:00
+SYN-CUST-000427,Fictional Customer 0427,synthetic.customer.0427@example.invalid,+1-202-555-0126,Retail,Active,2025-11-22T00:00:00+00:00,2025-11-22T00:00:00+00:00
+SYN-CUST-000428,Fictional Customer 0428,synthetic.customer.0428@example.invalid,+1-202-555-0127,Premium,Active,2025-11-23T00:00:00+00:00,2025-11-23T00:00:00+00:00
+SYN-CUST-000429,Fictional Customer 0429,synthetic.customer.0429@example.invalid,+1-202-555-0128,Premium,Active,2025-11-24T00:00:00+00:00,2025-11-24T00:00:00+00:00
+SYN-CUST-000430,Fictional Customer 0430,synthetic.customer.0430@example.invalid,+1-202-555-0129,Retail,Active,2025-11-25T00:00:00+00:00,2025-11-25T00:00:00+00:00
+SYN-CUST-000431,Fictional Customer 0431,synthetic.customer.0431@example.invalid,+1-202-555-0130,Retail,Active,2025-11-26T00:00:00+00:00,2025-11-26T00:00:00+00:00
+SYN-CUST-000432,Fictional Customer 0432,synthetic.customer.0432@example.invalid,+1-202-555-0131,Retail,Active,2025-11-27T00:00:00+00:00,2025-11-27T00:00:00+00:00
+SYN-CUST-000433,Fictional Customer 0433,synthetic.customer.0433@example.invalid,+1-202-555-0132,Retail,Active,2025-11-28T00:00:00+00:00,2025-11-28T00:00:00+00:00
+SYN-CUST-000434,Fictional Customer 0434,synthetic.customer.0434@example.invalid,+1-202-555-0133,Retail,Inactive,2025-11-29T00:00:00+00:00,2025-11-29T00:00:00+00:00
+SYN-CUST-000435,Fictional Customer 0435,synthetic.customer.0435@example.invalid,+1-202-555-0134,Premium,Inactive,2025-11-01T00:00:00+00:00,2025-11-01T00:00:00+00:00
+SYN-CUST-000436,Fictional Customer 0436,synthetic.customer.0436@example.invalid,+1-202-555-0135,Business,Active,2025-11-02T00:00:00+00:00,2025-11-02T00:00:00+00:00
+SYN-CUST-000437,Fictional Customer 0437,synthetic.customer.0437@example.invalid,+1-202-555-0136,Retail,At Risk,2025-11-03T00:00:00+00:00,2025-11-03T00:00:00+00:00
+SYN-CUST-000438,Fictional Customer 0438,synthetic.customer.0438@example.invalid,+1-202-555-0137,Premium,Active,2025-11-04T00:00:00+00:00,2025-11-04T00:00:00+00:00
+SYN-CUST-000439,Fictional Customer 0439,synthetic.customer.0439@example.invalid,+1-202-555-0138,Business,At Risk,2025-11-05T00:00:00+00:00,2025-11-05T00:00:00+00:00
+SYN-CUST-000440,Fictional Customer 0440,synthetic.customer.0440@example.invalid,+1-202-555-0139,Premium,At Risk,2025-11-06T00:00:00+00:00,2025-11-06T00:00:00+00:00
+SYN-CUST-000441,Fictional Customer 0441,synthetic.customer.0441@example.invalid,+1-202-555-0140,Retail,At Risk,2025-11-07T00:00:00+00:00,2025-11-07T00:00:00+00:00
+SYN-CUST-000442,Fictional Customer 0442,synthetic.customer.0442@example.invalid,+1-202-555-0141,Retail,Active,2025-11-08T00:00:00+00:00,2025-11-08T00:00:00+00:00
+SYN-CUST-000443,Fictional Customer 0443,synthetic.customer.0443@example.invalid,+1-202-555-0142,Retail,Active,2025-11-09T00:00:00+00:00,2025-11-09T00:00:00+00:00
+SYN-CUST-000444,Fictional Customer 0444,synthetic.customer.0444@example.invalid,+1-202-555-0143,Retail,At Risk,2025-11-10T00:00:00+00:00,2025-11-10T00:00:00+00:00
+SYN-CUST-000445,Fictional Customer 0445,synthetic.customer.0445@example.invalid,+1-202-555-0144,Retail,Inactive,2025-11-11T00:00:00+00:00,2025-11-11T00:00:00+00:00
+SYN-CUST-000446,Fictional Customer 0446,synthetic.customer.0446@example.invalid,+1-202-555-0145,Retail,Active,2025-11-12T00:00:00+00:00,2025-11-12T00:00:00+00:00
+SYN-CUST-000447,Fictional Customer 0447,synthetic.customer.0447@example.invalid,+1-202-555-0146,Retail,Active,2025-11-13T00:00:00+00:00,2025-11-13T00:00:00+00:00
+SYN-CUST-000448,Fictional Customer 0448,synthetic.customer.0448@example.invalid,+1-202-555-0147,Premium,At Risk,2025-11-14T00:00:00+00:00,2025-11-14T00:00:00+00:00
+SYN-CUST-000449,Fictional Customer 0449,synthetic.customer.0449@example.invalid,+1-202-555-0148,Retail,Active,2025-11-15T00:00:00+00:00,2025-11-15T00:00:00+00:00
+SYN-CUST-000450,Fictional Customer 0450,synthetic.customer.0450@example.invalid,+1-202-555-0149,Retail,Active,2025-11-16T00:00:00+00:00,2025-11-16T00:00:00+00:00
+SYN-CUST-000451,Fictional Customer 0451,synthetic.customer.0451@example.invalid,+1-202-555-0150,Premium,Active,2025-11-17T00:00:00+00:00,2025-11-17T00:00:00+00:00
+SYN-CUST-000452,Fictional Customer 0452,synthetic.customer.0452@example.invalid,+1-202-555-0151,Retail,At Risk,2025-11-18T00:00:00+00:00,2025-11-18T00:00:00+00:00
+SYN-CUST-000453,Fictional Customer 0453,synthetic.customer.0453@example.invalid,+1-202-555-0152,Retail,At Risk,2025-11-19T00:00:00+00:00,2025-11-19T00:00:00+00:00
+SYN-CUST-000454,Fictional Customer 0454,synthetic.customer.0454@example.invalid,+1-202-555-0153,Premium,Active,2025-11-20T00:00:00+00:00,2025-11-20T00:00:00+00:00
+SYN-CUST-000455,Fictional Customer 0455,synthetic.customer.0455@example.invalid,+1-202-555-0154,Premium,Active,2025-11-21T00:00:00+00:00,2025-11-21T00:00:00+00:00
+SYN-CUST-000456,Fictional Customer 0456,synthetic.customer.0456@example.invalid,+1-202-555-0155,Premium,At Risk,2025-11-22T00:00:00+00:00,2025-11-22T00:00:00+00:00
+SYN-CUST-000457,Fictional Customer 0457,synthetic.customer.0457@example.invalid,+1-202-555-0156,Retail,Active,2025-11-23T00:00:00+00:00,2025-11-23T00:00:00+00:00
+SYN-CUST-000458,Fictional Customer 0458,synthetic.customer.0458@example.invalid,+1-202-555-0157,Retail,Active,2025-11-24T00:00:00+00:00,2025-11-24T00:00:00+00:00
+SYN-CUST-000459,Fictional Customer 0459,synthetic.customer.0459@example.invalid,+1-202-555-0158,Retail,Active,2025-11-25T00:00:00+00:00,2025-11-25T00:00:00+00:00
+SYN-CUST-000460,Fictional Customer 0460,synthetic.customer.0460@example.invalid,+1-202-555-0159,Premium,Active,2025-11-26T00:00:00+00:00,2025-11-26T00:00:00+00:00
+SYN-CUST-000461,Fictional Customer 0461,synthetic.customer.0461@example.invalid,+1-202-555-0160,Premium,Active,2025-11-27T00:00:00+00:00,2025-11-27T00:00:00+00:00
+SYN-CUST-000462,Fictional Customer 0462,synthetic.customer.0462@example.invalid,+1-202-555-0161,Retail,At Risk,2025-11-28T00:00:00+00:00,2025-11-28T00:00:00+00:00
+SYN-CUST-000463,Fictional Customer 0463,synthetic.customer.0463@example.invalid,+1-202-555-0162,Retail,At Risk,2025-11-29T00:00:00+00:00,2025-11-29T00:00:00+00:00
+SYN-CUST-000464,Fictional Customer 0464,synthetic.customer.0464@example.invalid,+1-202-555-0163,Retail,Active,2025-11-01T00:00:00+00:00,2025-11-01T00:00:00+00:00
+SYN-CUST-000465,Fictional Customer 0465,synthetic.customer.0465@example.invalid,+1-202-555-0164,Retail,Inactive,2025-11-02T00:00:00+00:00,2025-11-02T00:00:00+00:00
+SYN-CUST-000466,Fictional Customer 0466,synthetic.customer.0466@example.invalid,+1-202-555-0165,Retail,Active,2025-11-03T00:00:00+00:00,2025-11-03T00:00:00+00:00
+SYN-CUST-000467,Fictional Customer 0467,synthetic.customer.0467@example.invalid,+1-202-555-0166,Retail,Active,2025-11-04T00:00:00+00:00,2025-11-04T00:00:00+00:00
+SYN-CUST-000468,Fictional Customer 0468,synthetic.customer.0468@example.invalid,+1-202-555-0167,Business,Active,2025-11-05T00:00:00+00:00,2025-11-05T00:00:00+00:00
+SYN-CUST-000469,Fictional Customer 0469,synthetic.customer.0469@example.invalid,+1-202-555-0168,Retail,Active,2025-11-06T00:00:00+00:00,2025-11-06T00:00:00+00:00
+SYN-CUST-000470,Fictional Customer 0470,synthetic.customer.0470@example.invalid,+1-202-555-0169,Retail,Active,2025-11-07T00:00:00+00:00,2025-11-07T00:00:00+00:00
+SYN-CUST-000471,Fictional Customer 0471,synthetic.customer.0471@example.invalid,+1-202-555-0170,Premium,At Risk,2025-11-08T00:00:00+00:00,2025-11-08T00:00:00+00:00
+SYN-CUST-000472,Fictional Customer 0472,synthetic.customer.0472@example.invalid,+1-202-555-0171,Retail,Active,2025-11-09T00:00:00+00:00,2025-11-09T00:00:00+00:00
+SYN-CUST-000473,Fictional Customer 0473,synthetic.customer.0473@example.invalid,+1-202-555-0172,Retail,Active,2025-11-10T00:00:00+00:00,2025-11-10T00:00:00+00:00
+SYN-CUST-000474,Fictional Customer 0474,synthetic.customer.0474@example.invalid,+1-202-555-0173,Retail,Inactive,2025-11-11T00:00:00+00:00,2025-11-11T00:00:00+00:00
+SYN-CUST-000475,Fictional Customer 0475,synthetic.customer.0475@example.invalid,+1-202-555-0174,Premium,Active,2025-11-12T00:00:00+00:00,2025-11-12T00:00:00+00:00
+SYN-CUST-000476,Fictional Customer 0476,synthetic.customer.0476@example.invalid,+1-202-555-0175,Retail,Active,2025-11-13T00:00:00+00:00,2025-11-13T00:00:00+00:00
+SYN-CUST-000477,Fictional Customer 0477,synthetic.customer.0477@example.invalid,+1-202-555-0176,Retail,Inactive,2025-11-14T00:00:00+00:00,2025-11-14T00:00:00+00:00
+SYN-CUST-000478,Fictional Customer 0478,synthetic.customer.0478@example.invalid,+1-202-555-0177,Retail,Active,2025-11-15T00:00:00+00:00,2025-11-15T00:00:00+00:00
+SYN-CUST-000479,Fictional Customer 0479,synthetic.customer.0479@example.invalid,+1-202-555-0178,Premium,Inactive,2025-11-16T00:00:00+00:00,2025-11-16T00:00:00+00:00
+SYN-CUST-000480,Fictional Customer 0480,synthetic.customer.0480@example.invalid,+1-202-555-0179,Retail,Active,2025-11-17T00:00:00+00:00,2025-11-17T00:00:00+00:00
+SYN-CUST-000481,Fictional Customer 0481,synthetic.customer.0481@example.invalid,+1-202-555-0180,Retail,Active,2025-11-18T00:00:00+00:00,2025-11-18T00:00:00+00:00
+SYN-CUST-000482,Fictional Customer 0482,synthetic.customer.0482@example.invalid,+1-202-555-0181,Retail,Inactive,2025-11-19T00:00:00+00:00,2025-11-19T00:00:00+00:00
+SYN-CUST-000483,Fictional Customer 0483,synthetic.customer.0483@example.invalid,+1-202-555-0182,Retail,At Risk,2025-11-20T00:00:00+00:00,2025-11-20T00:00:00+00:00
+SYN-CUST-000484,Fictional Customer 0484,synthetic.customer.0484@example.invalid,+1-202-555-0183,Retail,Active,2025-11-21T00:00:00+00:00,2025-11-21T00:00:00+00:00
+SYN-CUST-000485,Fictional Customer 0485,synthetic.customer.0485@example.invalid,+1-202-555-0184,Premium,At Risk,2025-11-22T00:00:00+00:00,2025-11-22T00:00:00+00:00
+SYN-CUST-000486,Fictional Customer 0486,synthetic.customer.0486@example.invalid,+1-202-555-0185,Retail,Active,2025-11-23T00:00:00+00:00,2025-11-23T00:00:00+00:00
+SYN-CUST-000487,Fictional Customer 0487,synthetic.customer.0487@example.invalid,+1-202-555-0186,Business,At Risk,2025-11-24T00:00:00+00:00,2025-11-24T00:00:00+00:00
+SYN-CUST-000488,Fictional Customer 0488,synthetic.customer.0488@example.invalid,+1-202-555-0187,Retail,Active,2025-11-25T00:00:00+00:00,2025-11-25T00:00:00+00:00
+SYN-CUST-000489,Fictional Customer 0489,synthetic.customer.0489@example.invalid,+1-202-555-0188,Premium,Active,2025-11-26T00:00:00+00:00,2025-11-26T00:00:00+00:00
+SYN-CUST-000490,Fictional Customer 0490,synthetic.customer.0490@example.invalid,+1-202-555-0189,Retail,At Risk,2025-11-27T00:00:00+00:00,2025-11-27T00:00:00+00:00
+SYN-CUST-000491,Fictional Customer 0491,synthetic.customer.0491@example.invalid,+1-202-555-0190,Retail,Active,2025-11-28T00:00:00+00:00,2025-11-28T00:00:00+00:00
+SYN-CUST-000492,Fictional Customer 0492,synthetic.customer.0492@example.invalid,+1-202-555-0191,Retail,Active,2025-11-29T00:00:00+00:00,2025-11-29T00:00:00+00:00
+SYN-CUST-000493,Fictional Customer 0493,synthetic.customer.0493@example.invalid,+1-202-555-0192,Retail,Active,2025-11-01T00:00:00+00:00,2025-11-01T00:00:00+00:00
+SYN-CUST-000494,Fictional Customer 0494,synthetic.customer.0494@example.invalid,+1-202-555-0193,Premium,At Risk,2025-11-02T00:00:00+00:00,2025-11-02T00:00:00+00:00
+SYN-CUST-000495,Fictional Customer 0495,synthetic.customer.0495@example.invalid,+1-202-555-0194,Retail,At Risk,2025-11-03T00:00:00+00:00,2025-11-03T00:00:00+00:00
+SYN-CUST-000496,Fictional Customer 0496,synthetic.customer.0496@example.invalid,+1-202-555-0195,Retail,Active,2025-11-04T00:00:00+00:00,2025-11-04T00:00:00+00:00
+SYN-CUST-000497,Fictional Customer 0497,synthetic.customer.0497@example.invalid,+1-202-555-0196,Retail,Inactive,2025-11-05T00:00:00+00:00,2025-11-05T00:00:00+00:00
+SYN-CUST-000498,Fictional Customer 0498,synthetic.customer.0498@example.invalid,+1-202-555-0197,Premium,Inactive,2025-11-06T00:00:00+00:00,2025-11-06T00:00:00+00:00
+SYN-CUST-000499,Fictional Customer 0499,synthetic.customer.0499@example.invalid,+1-202-555-0198,Retail,Active,2025-11-07T00:00:00+00:00,2025-11-07T00:00:00+00:00
+SYN-CUST-000500,Fictional Customer 0500,synthetic.customer.0500@example.invalid,+1-202-555-0199,Retail,Active,2025-11-08T00:00:00+00:00,2025-11-08T00:00:00+00:00

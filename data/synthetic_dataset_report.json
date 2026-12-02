@@ -1,0 +1,100 @@
+{
+  "currency_distribution": {
+    "AUD": 812,
+    "CAD": 995,
+    "EUR": 1645,
+    "GBP": 1392,
+    "JPY": 696,
+    "KWD": 438,
+    "USD": 4022
+  },
+  "customer_count": 500,
+  "customer_profile_distribution": {
+    "declining_activity": 75,
+    "frequently_active": 75,
+    "low_activity": 100,
+    "no_recent_activity": 50,
+    "regular": 200
+  },
+  "dataset": "Finova synthetic development dataset",
+  "existing_schema_compatibility": {
+    "currencies_and_minor_unit_scales": {
+      "AUD": 2,
+      "CAD": 2,
+      "EUR": 2,
+      "GBP": 2,
+      "JPY": 0,
+      "KWD": 3,
+      "USD": 2
+    },
+    "customer_columns_match_existing_table": true,
+    "transaction_columns_match_existing_table": true
+  },
+  "live_database_modified": false,
+  "profile_last_transaction_date_utc": {
+    "declining_activity": "2026-09-30T01:44:25+00:00",
+    "frequently_active": "2026-11-30T22:38:01+00:00",
+    "low_activity": "2026-11-30T16:45:37+00:00",
+    "no_recent_activity": "2026-07-31T20:17:01+00:00",
+    "regular": "2026-11-30T22:23:45+00:00"
+  },
+  "quality_checks": {
+    "all_amounts_positive_integer_minor_units": true,
+    "all_currency_codes_supported": true,
+    "all_currency_precisions_validated": true,
+    "all_customer_fields_validated": true,
+    "all_statuses_supported": true,
+    "all_transaction_customer_ids_exist": true,
+    "all_transaction_fields_validated": true,
+    "all_transaction_types_supported": true,
+    "all_transactions_within_date_window": true,
+    "completed_transactions_are_majority": true,
+    "customer_count_is_500": true,
+    "customer_emails_unique": true,
+    "customer_ids_match_synthetic_format": true,
+    "customer_ids_unique": true,
+    "customer_profile_counts_match_plan": true,
+    "declining_activity_profile_tapers_off_by_october": true,
+    "no_recent_activity_profile_has_no_transactions_after_july": true,
+    "profile_transaction_counts_match_plan": true,
+    "transaction_count_is_10000": true,
+    "transaction_ids_match_synthetic_format": true,
+    "transaction_ids_unique": true,
+    "transactions_cover_all_12_months": true
+  },
+  "reference_window_utc": {
+    "end": "2026-11-30T23:59:59+00:00",
+    "first_record": "2025-12-01T00:30:15+00:00",
+    "last_record": "2026-11-30T22:38:01+00:00",
+    "start": "2025-12-01T00:00:00+00:00"
+  },
+  "seed": 20261130,
+  "status_distribution": {
+    "Completed": 8991,
+    "Failed": 315,
+    "Pending": 498,
+    "Reversed": 196
+  },
+  "transaction_count": 10000,
+  "transaction_type_distribution": {
+    "Card Payment": 3559,
+    "Deposit": 1190,
+    "Direct Debit": 1184,
+    "Fee": 603,
+    "Refund": 491,
+    "Transfer": 2178,
+    "Withdrawal": 795
+  },
+  "transactions_by_customer_profile": {
+    "declining_activity": 1800,
+    "frequently_active": 2250,
+    "low_activity": 1000,
+    "no_recent_activity": 950,
+    "regular": 4000
+  },
+  "transactions_per_customer": {
+    "average": 20.0,
+    "maximum": 30,
+    "minimum": 10
+  }
+}

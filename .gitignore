@@ -1,0 +1,6 @@
+.streamlit/secrets.toml
+.streamlit/auth_users.json
+.env
+*.db
+*.pyc
+__pycache__/
