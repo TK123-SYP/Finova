@@ -6,16 +6,18 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
 from data.import_synthetic_dataset import import_synthetic_dataset
+from database import db_connection
+from database.initialize_db import initialize_database
 
 
 CUSTOMERS_CSV = PROJECT_ROOT / "data" / "synthetic_customers.csv"
 TRANSACTIONS_CSV = PROJECT_ROOT / "data" / "synthetic_transactions.csv"
-LIVE_DATABASE = PROJECT_ROOT / "database" / "finova.db"
 
 
 class SyntheticDatasetImportTests(unittest.TestCase):
@@ -24,22 +26,12 @@ class SyntheticDatasetImportTests(unittest.TestCase):
         self.addCleanup(self.temporary_directory.cleanup)
         self.directory = Path(self.temporary_directory.name)
         self.database_path = self.directory / "isolated_finova.db"
-        self._copy_live_database_to_isolated_file()
+        with patch.object(db_connection, "DATABASE_PATH", self.database_path):
+            initialize_database()
         self.baseline_customers = self._rows_by_id("customers", "customer_id")
         self.baseline_transactions = self._rows_by_id(
             "transactions", "transaction_id"
         )
-
-    def _copy_live_database_to_isolated_file(self) -> None:
-        source = sqlite3.connect(
-            f"{LIVE_DATABASE.resolve().as_uri()}?mode=ro", uri=True
-        )
-        destination = sqlite3.connect(self.database_path)
-        try:
-            source.backup(destination)
-        finally:
-            destination.close()
-            source.close()
 
     def _rows_by_id(self, table: str, id_column: str) -> dict[str, tuple]:
         connection = sqlite3.connect(self.database_path)

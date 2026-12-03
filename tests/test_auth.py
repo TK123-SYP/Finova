@@ -1,4 +1,5 @@
 import json
+import os
 import tempfile
 import unittest
 from pathlib import Path
@@ -33,6 +34,43 @@ class AuthenticationTests(unittest.TestCase):
         self.assertEqual(matched.role, "Admin")
         self.assertIsNone(
             credentials_match("finova-admin", "wrong", users)
+        )
+
+    def test_cloud_users_load_from_streamlit_secrets_with_roles_and_hashes(self):
+        password_hash = hash_password("strong-cloud-admin-password")
+        configured_users = [
+            {
+                "username": "finova-admin",
+                "password_hash": password_hash,
+                "role": "Admin",
+            },
+            {
+                "username": "finova-analyst",
+                "password_hash": password_hash,
+                "role": "Analyst",
+            },
+            {
+                "username": "finova-viewer",
+                "password_hash": password_hash,
+                "role": "Viewer",
+            },
+        ]
+        with (
+            patch.dict(os.environ, {"FINOVA_AUTH_USERS_JSON": ""}),
+            patch("utils.auth.st.secrets", {"auth": {"users": configured_users}}),
+        ):
+            users = get_auth_users()
+
+        self.assertEqual(
+            {user.username: user.role for user in users},
+            {
+                "finova-admin": "Admin",
+                "finova-analyst": "Analyst",
+                "finova-viewer": "Viewer",
+            },
+        )
+        self.assertTrue(
+            all(verify_password("strong-cloud-admin-password", user.password_hash) for user in users)
         )
 
     def test_database_role_permissions_require_an_authenticated_role(self):

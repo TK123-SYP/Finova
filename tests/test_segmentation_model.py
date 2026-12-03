@@ -1,5 +1,4 @@
 import json
-import sqlite3
 import tempfile
 import unittest
 from datetime import datetime, timedelta, timezone
@@ -11,6 +10,7 @@ from plotly.utils import PlotlyJSONEncoder
 
 from data.import_synthetic_dataset import import_synthetic_dataset
 from database import db_connection
+from database.initialize_db import initialize_database
 from database.transaction_db import (
     CURRENCY_MINOR_UNITS,
     TRANSACTION_TYPES,
@@ -225,19 +225,8 @@ class CustomerSegmentationModelTests(unittest.TestCase):
     def test_synthetic_dataset_runs_through_isolated_database_query_and_model(self):
         with tempfile.TemporaryDirectory() as temporary_directory:
             isolated_database = Path(temporary_directory) / "segmentation_test.db"
-            source = sqlite3.connect(
-                f"{db_connection.DATABASE_PATH.resolve().as_uri()}?mode=ro",
-                uri=True,
-            )
-            destination = sqlite3.connect(isolated_database)
-            try:
-                source_customer_count = source.execute(
-                    "SELECT COUNT(*) FROM customers"
-                ).fetchone()[0]
-                source.backup(destination)
-            finally:
-                destination.close()
-                source.close()
+            with patch.object(db_connection, "DATABASE_PATH", isolated_database):
+                initialize_database()
 
             import_summary = import_synthetic_dataset(
                 PROJECT_ROOT / "data" / "synthetic_customers.csv",
@@ -263,7 +252,7 @@ class CustomerSegmentationModelTests(unittest.TestCase):
 
             self.assertEqual(
                 feature_set.customer_count,
-                source_customer_count + 500,
+                500,
             )
             self.assertGreaterEqual(len(feature_set.features), 3)
             self.assertEqual(result.cluster_summary["customers"].sum(), len(feature_set.features))

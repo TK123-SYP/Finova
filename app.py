@@ -4,7 +4,6 @@ import sqlite3
 
 import streamlit as st
 
-from database.initialize_db import initialize_database
 from utils.auth import require_authentication
 from utils.styling import (
     apply_shared_styles,
@@ -33,9 +32,15 @@ if st.sidebar.button("Sign out"):
     st.rerun()
 
 try:
+    from database.initialize_db import initialize_database
+
     initialize_database()
-except (OSError, sqlite3.Error) as error:
-    st.error(f"Finova could not open its customer database: {error}")
+except (OSError, sqlite3.Error, ValueError) as error:
+    st.error(
+        "Finova could not initialize its customer database. Check that the "
+        "database.path secret (or FINOVA_DATABASE_PATH) points to a writable "
+        f"SQLite location: {error}"
+    )
     st.stop()
 
 navigation_sections = {

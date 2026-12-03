@@ -1,9 +1,11 @@
+import importlib
 import os
 import sqlite3
 import tempfile
 import unittest
 from contextlib import closing
 from pathlib import Path
+from types import SimpleNamespace
 from unittest.mock import patch
 
 from data.import_synthetic_dataset import import_synthetic_dataset
@@ -32,11 +34,25 @@ from utils.auth import AuthUser
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-TEST_DATABASE = PROJECT_ROOT / "database" / "finova_test.db"
-LIVE_DATABASE = PROJECT_ROOT / "database" / "finova.db"
 
 
 class IsolatedDatabaseTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.temporary_directory = tempfile.TemporaryDirectory()
+        cls.addClassCleanup(cls.temporary_directory.cleanup)
+        cls.test_database = Path(cls.temporary_directory.name) / "finova_test.db"
+        with patch.object(db_connection, "DATABASE_PATH", cls.test_database):
+            initialize_database()
+        summary = import_synthetic_dataset(
+            PROJECT_ROOT / "data" / "synthetic_customers.csv",
+            PROJECT_ROOT / "data" / "synthetic_transactions.csv",
+            cls.test_database,
+            dry_run=False,
+        )
+        if summary["status"] != "imported":
+            raise RuntimeError("Could not prepare the isolated synthetic test database.")
+
     def test_customer_and_transaction_changes_are_audited_atomically(self):
         with tempfile.TemporaryDirectory() as temporary_directory:
             database_path = Path(temporary_directory) / "finova-audit.db"
@@ -223,27 +239,41 @@ class IsolatedDatabaseTests(unittest.TestCase):
                     connection.close()
 
     def test_environment_database_override_is_explicit_and_resolves_relative_paths(self):
-        with patch.dict(
-            os.environ,
-            {"FINOVA_DATABASE_PATH": "database/finova_test.db"},
-            clear=False,
+        with (
+            patch.dict(os.environ, {"FINOVA_DATABASE_PATH": "database/finova_test.db"}),
+            patch.object(db_connection, "st", SimpleNamespace(secrets={})),
         ):
-            import importlib
+            self.assertEqual(
+                db_connection._resolve_database_path(),
+                (PROJECT_ROOT / "database" / "finova_test.db").resolve(),
+            )
 
-            module = importlib.import_module("database.db_connection")
-            reloaded = importlib.reload(module)
-            self.assertEqual(reloaded.DATABASE_PATH, TEST_DATABASE.resolve())
+        with (
+            patch.dict(os.environ, {"FINOVA_DATABASE_PATH": ""}),
+            patch.object(db_connection, "st", SimpleNamespace(secrets={})),
+        ):
+            self.assertEqual(
+                db_connection._resolve_database_path(),
+                (PROJECT_ROOT / "database" / "finova.db").resolve(),
+            )
 
-        import importlib
-
-        reloaded = importlib.reload(
-            importlib.import_module("database.db_connection")
+    def test_streamlit_secret_database_path_resolves_relative_paths(self):
+        module = importlib.import_module("database.db_connection")
+        streamlit_stub = SimpleNamespace(
+            secrets={"database": {"path": "runtime/finova.db"}}
         )
-        self.assertEqual(reloaded.DATABASE_PATH, LIVE_DATABASE.resolve())
+        with (
+            patch.dict(os.environ, {"FINOVA_DATABASE_PATH": ""}),
+            patch.object(module, "st", streamlit_stub),
+        ):
+            self.assertEqual(
+                module._resolve_database_path(),
+                (PROJECT_ROOT / "runtime" / "finova.db").resolve(),
+            )
 
     def test_isolated_database_counts_integrity_and_rerun_safety(self):
-        self.assertTrue(TEST_DATABASE.exists())
-        connection = sqlite3.connect(TEST_DATABASE)
+        self.assertTrue(self.test_database.exists())
+        connection = sqlite3.connect(self.test_database)
         try:
             customer_count = connection.execute(
                 "SELECT COUNT(*) FROM customers"
@@ -265,21 +295,21 @@ class IsolatedDatabaseTests(unittest.TestCase):
 
         self.assertEqual(synthetic_customer_count, 500)
         self.assertEqual(synthetic_transaction_count, 10000)
-        self.assertGreaterEqual(customer_count, 502)
-        self.assertGreaterEqual(transaction_count, 10001)
+        self.assertEqual(customer_count, 500)
+        self.assertEqual(transaction_count, 10000)
         self.assertEqual(foreign_key_errors, [])
 
         rerun = import_synthetic_dataset(
             PROJECT_ROOT / "data" / "synthetic_customers.csv",
             PROJECT_ROOT / "data" / "synthetic_transactions.csv",
-            TEST_DATABASE,
+            self.test_database,
             dry_run=False,
         )
         self.assertEqual(rerun["status"], "imported")
         self.assertGreater(rerun["records_skipped"], 0)
 
     def test_features_and_recommendations_run_for_all_synthetic_customers(self):
-        with patch.object(db_connection, "DATABASE_PATH", TEST_DATABASE):
+        with patch.object(db_connection, "DATABASE_PATH", self.test_database):
             activity_rows = get_customer_segmentation_activity()
             customer_ids = get_recommendation_customer_ids()
             churn_rows = get_customer_churn_activity()
@@ -312,7 +342,7 @@ class IsolatedDatabaseTests(unittest.TestCase):
         self.assertEqual(len(synthetic_churn), 500)
 
         for customer_id in synthetic_ids:
-            with patch.object(db_connection, "DATABASE_PATH", TEST_DATABASE):
+            with patch.object(db_connection, "DATABASE_PATH", self.test_database):
                 recommendation_activity = get_customer_recommendation_activity(customer_id)
             result = generate_product_recommendations(recommendation_activity)
             self.assertTrue(isinstance(result.suggestions, tuple))
